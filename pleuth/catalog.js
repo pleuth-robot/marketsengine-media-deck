@@ -1,6 +1,30 @@
 const PLEUTH = [
  {
   "type": "video",
+  "id": "follow-the-mark",
+  "group": "Pleuth · Field films",
+  "ratio": "1280×720 · 43 s",
+  "title": "Follow the mark",
+  "sub": "Grocery distribution · The crate moves. Watch the orange stripe under it.",
+  "meta": "A seized conveyor idler or a lost speed signal? The crew compares a physical marker with Data Crawler API readings and Modulo vibration. Plant Crawler stages the kit. Troubleshoot Agent and Maintenance Agent carry the case through retest. Short Modulo CAD, simulated readings and an illustrative robot sequence.",
+  "src": "pleuth/films/follow-the-mark.mp4",
+  "thumb": "pleuth/films/follow-the-mark.jpg",
+  "captions": "pleuth/films/follow-the-mark.vtt"
+ },
+ {
+  "type": "video",
+  "id": "one-short-pour",
+  "group": "Pleuth · Field films",
+  "ratio": "1280×720 · 49 s",
+  "title": "One short pour",
+  "sub": "Beverage filling · Four bottles look right. Why is the middle one short?",
+  "meta": "A technician dispatches Plant Crawler, reviews the Modulo vibration sample and compares fill rate in the Data Crawler API. Troubleshoot Agent proposes scale. Maintenance Agent tracks the nozzle exchange. CGI with the long Modulo CAD and synthetic readings. The retest covers flow. Product quality remains open.",
+  "src": "pleuth/films/one-short-pour.mp4",
+  "thumb": "pleuth/films/one-short-pour.jpg",
+  "captions": "pleuth/films/one-short-pour.vtt"
+ },
+ {
+  "type": "video",
   "id": "trailer",
   "group": "Pleuth · Trailer",
   "ratio": "1280×720 · 43 s",
