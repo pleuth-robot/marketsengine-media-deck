@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.250
+The right code on the wrong parcel?
+
+00:00:03.250 --> 00:00:06.750
+Which signals differ first?
+
+00:00:06.750 --> 00:00:09.000
+ReadDone · 500 ms
+
+00:00:09.000 --> 00:00:12.000
+The first read missed its parcel window.
