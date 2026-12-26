@@ -1,0 +1,30 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · The display says the
+face is cold.
+
+00:00:03.000 --> 00:00:06.000
+Response · What exactly is the
+probe touching?
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Blister sealer
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Thermocouple detached
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Restore sensor
+contact
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 0.6 → 31.28 → 0.6041

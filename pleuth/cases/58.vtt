@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · I hear the motor. No bin
+arrived.
+
+00:00:03.000 --> 00:00:06.000
+Response · Where does the movement
+stop?
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Carousel bin store
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Chain master link
+separation
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Repair chain
+assembly
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 15 → 3e-05 → 15

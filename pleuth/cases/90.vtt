@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · The brake is late
+letting go.
+
+00:00:03.000 --> 00:00:06.000
+Response · When did the pressure
+finally fall?
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Brake cylinder rig
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Return port
+obstruction
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Restore exhaust
+passage
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 0.8 → 3.998 → 0.8

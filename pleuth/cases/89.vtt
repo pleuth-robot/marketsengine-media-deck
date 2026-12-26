@@ -1,0 +1,30 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · The socket turns. The
+torque stalls.
+
+00:00:03.000 --> 00:00:06.000
+Response · Does the fastener turn
+with it?
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Rail fastener tool
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Torque socket rounded
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Replace worn
+socket
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 230 → 92 → 230

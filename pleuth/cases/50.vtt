@@ -1,0 +1,30 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · The dryer is running
+short of air.
+
+00:00:03.000 --> 00:00:06.000
+Response · Where does the pressure
+drop start?
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Resin dryer
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Desiccant channel
+collapse
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Restore drying bed
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 48 → 16.02 → 48

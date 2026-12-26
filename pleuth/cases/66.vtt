@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · Every tile hops at this
+roller.
+
+00:00:03.000 --> 00:00:06.000
+Response · Does the hop follow the
+sleeve?
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Tile transfer
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Roller ceramic sleeve
+spall
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Replace spalled
+sleeve
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 0.3 → 3.684 → 0.3

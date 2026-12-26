@@ -1,0 +1,30 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · The kiln loses heat near
+the door.
+
+00:00:03.000 --> 00:00:06.000
+Response · Follow the edge of the
+opening.
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Tile kiln
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Door gasket shrinkage
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Restore kiln
+gasket
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 4 → 69.47 → 4.009

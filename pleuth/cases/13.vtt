@@ -1,0 +1,30 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · That parcel took the
+wrong exit.
+
+00:00:03.000 --> 00:00:06.000
+Response · Did the gate finish its
+stroke?
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Parcel diverter
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Solenoid plunger stuck
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Exchange the valve
+cartridge
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 82 → 3 → 82

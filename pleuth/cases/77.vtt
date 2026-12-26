@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · The feeder lost another
+sheet.
+
+00:00:03.000 --> 00:00:06.000
+Response · Is suction reaching the
+paper?
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Sheet feeder
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Pickup belt
+perforations plugged
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Replace vacuum
+belt
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 490 → 218 → 490

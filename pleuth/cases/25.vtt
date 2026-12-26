@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · That tray went past its
+mark.
+
+00:00:03.000 --> 00:00:06.000
+Response · Did the home position
+move too?
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Cell tray indexer
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Index stop screw
+backed out
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Restore retained
+stop
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 55 → 67 → 55

@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · The press is getting
+short blanks.
+
+00:00:03.000 --> 00:00:06.000
+Response · Did the roll turn the
+full distance?
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Coil feeder
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Feed roll pressure
+loss
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Restore pressure
+actuator
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 130 → 91 → 130

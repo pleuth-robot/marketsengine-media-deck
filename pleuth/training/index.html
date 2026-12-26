@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pleuth • The next piece of evidence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#122b30;font:16px/1.48 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}header,nav,.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}header{background:#0d2028;color:#fff;justify-content:space-between;padding:14px 4vw}header strong{font-size:23px;letter-spacing:-.04em}header span{font-size:13px;color:#bde8e3}h1{font:normal clamp(35px,4.3vw,65px)/1.08 Georgia,serif;margin:11px 0 14px;letter-spacing:-.035em}button,summary{cursor:pointer}button{background:#fff;border:1px solid #bacac7;border-radius:8px;padding:12px 16px;color:inherit;font:600 14px/1.36 system-ui;text-align:left}button:disabled{opacity:.52;cursor:default}button:hover:enabled{border-color:#068879}button:focus-visible,summary:focus-visible{outline:3px solid #d87230;outline-offset:2px}button[aria-pressed=true]{background:#123b3d;color:white;border-color:#123b3d}main{width:min(1380px,92vw);margin:26px auto 54px}nav{margin-bottom:25px}nav button{flex:1;padding:14px 19px}nav span{display:block;font-size:12px;font-weight:450;margin-top:4px}small,.mono{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em;color:#356d68}.bar{justify-content:space-between}#body{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(325px,1fr);gap:24px;align-items:start}#screen{display:block;width:100%;aspect-ratio:16/9;background:#0d2028;border-radius:10px}#crew{max-width:78ch;margin:0 0 19px;font-size:17px}#rail{background:white;padding:20px 22px 23px;border-radius:10px;border-top:5px solid var(--tone)}h2{font-size:22px;line-height:1.23;letter-spacing:-.025em;margin:8px 0 17px}#choices{display:grid;gap:9px}#choices button{display:grid;grid-template-columns:25px 1fr;font-weight:500;padding:13px 12px;gap:6px}#choices b{font-weight:700}#commit,#next{background:#ffac72;border-color:#ffac72;color:#1d2525;width:100%;margin-top:15px;text-align:center}#controls{margin-top:12px}#controls button{font-size:13px}#progress{font-size:14px}#trace{display:flex;margin-top:14px;gap:10px}#trace div{padding:12px 15px;background:#e1e9e5;flex:1;border-radius:8px}#trace b{display:block;font-size:22px;font-variant-numeric:tabular-nums}#trace div:last-child{background:#cbe8df}#trace div.locked{background:#e8e8e3;color:#546467}p{margin:6px 0 13px}details{padding:12px 0;border-bottom:1px solid #cad5d1}summary{font-size:15px;font-weight:600}details p{padding:7px 0;color:#305551;font-size:15px}footer{margin-top:30px;padding-top:14px;border-top:1px solid #c6cecb;font-size:13px;color:#50696a}#note{font-size:13px;color:#3d605e;min-height:18px}#score{color:#70e2c4}#why{background:#edf4f1;border-radius:6px;padding:12px 15px}#reset{background:transparent;color:white;padding:8px 12px;border-color:#527170}#hint{margin-top:12px;font-size:14px}#verify{padding-top:10px;border-top:1px solid #cad5d1}#detail{margin-top:14px}#result{padding:8px 20px;background:#fff;border-radius:10px;margin-top:16px}#result p{font-size:14px} [hidden]{display:none!important}
+@media(max-width:925px){#body{grid-template-columns:1fr;gap:16px}main{margin:15px auto}#rail{padding:16px}#trace div{padding:9px 8px}#trace b{font-size:16px}#trace small{font-size:10px}#crew{font-size:15px}nav{gap:4px;margin-bottom:14px}nav button{font-size:12px;padding:11px 7px}nav span{font-size:10px}#controls{gap:4px}#controls button{padding:8px;font-size:12px}header span:first-of-type{display:none}#body>div{min-width:0}#progress{font-size:12px}header{gap:5px}#reset{font-size:12px}#trace{gap:5px}}
+</style>
+<header><div class=bar><strong>Pleuth</strong><span>Training room　/　Evidence decisions</span></div><div class=bar><output id=score></output><button id=reset>Start over</button></div></header>
+<main>
+<nav id=cases aria-label="Choose a case"></nav>
+<div class=bar><small id=role></small><div id=progress></div></div>
+<h1 id=title></h1><p id=crew></p>
+<div id=body>
+<div>
+<div id=player></div>
+<div id=controls class=bar><div class=bar><button id=replay>Watch from start</button><button id=pause>Freeze the signal</button></div><small id=part></small></div>
+<div id=trace></div>
+<div id=detail></div>
+</div>
+<section id=rail aria-live="polite"></section>
+</div>
+<section id=result hidden></section>
+<footer>Fictional handovers with silent MuJoCo footage and synthetic process readings. Each decision earns one point for the most useful evidence request. Grading covers the simulated case only. The examples do not authorize service or startup. Progress stays in this tab until reset or reload.</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id), rows=[{"id": "20", "tone": "68E0C4", "title": "The corner that lets go", "crew": "Dairy packaging lead", "hook": "Two board lots. The same corner drops.", "premise": "The line has switched paperboard lots. The operator says the same corner still slips. A buyer suspects the new board. A mechanic suspects the pickup station.", "contest": "Does the loss follow the board or the pickup position?", "freeze": "Which comparison would separate those two causes?", "question": "Which record would you request first?", "plant": "Dairy", "station": "Carton former", "channel": "Vacuum magnitude", "unit": "kPa", "values": ["64", "19.02"], "choices": ["Compare purchase dates for the two board lots.", "Compare vacuum by pickup position across both lots.", "Average the readings for the entire shift."]}, {"id": "68", "tone": "FFC16A", "title": "One blind hole", "crew": "Stamping toolmaker", "hook": "The strip looks finished. One hole is still closed.", "premise": "An inspector has marked one incomplete opening on a sample strip. The press team suspects the strip moved between strokes. The toolmaker wants to know whether one cavity keeps failing.", "contest": "Is one feature short, or has the whole pattern moved?", "freeze": "What would distinguish a local fault from a feed shift?", "question": "What best tests the toolmaker’s theory?", "plant": "Metal stamping", "station": "Stamping tool", "channel": "Penetration", "unit": "mm", "values": ["12", "4"], "choices": ["Compare the total reject count on each shift.", "Use the single shallow reading to rule out misfeed.", "Overlay feature positions on consecutive sample strips."]}, {"id": "81", "tone": "ABBCFF", "title": "After the off command", "crew": "Solar test engineer", "hook": "The command says off. What does the circuit say?", "premise": "In the scripted handover, a tester remembers an off command. The current trace is rising. A reviewer asks whether the command and reading even describe the same interval.", "contest": "Is the mismatch physical, or are two clocks out of step?", "freeze": "Which evidence would put the two events in order?", "question": "Which evidence would you trust for the timeline?", "plant": "Solar manufacturing", "station": "Junction box jig", "channel": "Return current", "unit": "mA", "values": ["0", "84"], "choices": ["Align command, feedback and current records on one clock.", "Treat the command log as proof of the contact position.", "Declare a failed part from the current peak alone."]}];
+const answers={}, picks={}, submitted={};
+let current=0, chosen=null, pending=false, player;
+const text=(id,value)=>$(id).textContent=value;
+function el(tag,s){const node=document.createElement(tag);if(s!=null)node.textContent=s;return node}
+function details(target,question,answer){let d=el('details');d.append(el('summary',question),el('p',answer));target.append(d)}
+function solution(x){answers[x.id]=x}
+function stats(){
+ let count=Object.keys(submitted).length,score=rows.reduce((a,r)=>a+Number(submitted[r.id]!==undefined&&submitted[r.id]===answers[r.id]?.correct),0);
+ text('score',score+' / 3 points');text('progress',count+' of 3 decisions recorded');
+ $('result').hidden=count!==3;
+ if(count===3){$('result').replaceChildren(el('h2','Round complete · '+score+' / 3'),el('p','Pick a completed case above to review your reasoning. For each one, name the observation that would change your mind.'))}
+ [...$('cases').children].forEach((b,i)=>{b.setAttribute('aria-pressed',String(i===current));b.lastChild.textContent=rows[i].plant+(submitted[rows[i].id]!=null?' ✓':'')})
+}
+function play(r,answer,auto){
+ if(player){player.pause();player.removeAttribute('src');player.load();player.remove()}
+ player=el('video');player.id='screen';player.controls=true;player.playsInline=true;player.muted=true;player.preload='auto';player.src='media/'+r.id+'-'+(answer?'answer':'question')+'.mp4';
+ player.setAttribute('aria-label',r.station+' '+(answer?'explanation and retest':'case and signal'));
+ $('player').replaceChildren(player);text('part',answer?'Explanation · 12 s':'Challenge · 12 s');
+ text('pause',answer?'Pause at retest':'Freeze the signal');
+ if(auto)player.play().catch(()=>{});
+}
+function readings(r,answer){
+ const t=$('trace');t.replaceChildren();
+ ['Startup','Fault','Retest'].forEach((name,i)=>{
+ let d=el('div'),value=i<2?r.values[i]:answer?.retest;
+ if(value==null)d.className='locked';
+ d.append(el('small',name),el('b',value==null?'Locked':value+' '+r.unit));t.append(d)
+ });
+ let det=$('detail');det.replaceChildren();
+ details(det,'Read the challenge',r.hook+' '+r.channel+' changes from '+r.values[0]+' to '+r.values[1]+' '+r.unit+'. '+r.contest+' '+r.freeze);
+ if(answer)details(det,'Read the explanation',answer.cause+'. '+answer.alternate+' '+answer.limit+' The simulated intervention is shown as “'+answer.fix+'”. '+answer.proof);
+}
+function choose(i,auto=false){
+ if(pending)return;
+ current=i;const r=rows[i],a=submitted[r.id]!=null?answers[r.id]:null;
+ chosen=picks[r.id]??null;stats();document.documentElement.style.setProperty('--tone','#'+r.tone);
+ text('role',r.crew+'   /   '+r.channel);text('title',r.title);text('crew',r.premise);
+ play(r,!!a,auto);readings(r,a);
+ const rail=$('rail');rail.replaceChildren();
+ if(a){
+ const correct=submitted[r.id]===a.correct,why=el('p',a.feedback[submitted[r.id]]);why.id='why';
+ rail.append(el('small',correct?'Strongest check · 1 point':'Review the choice · 0 points'),el('h2',a.cause),el('p','You chose “'+r.choices[submitted[r.id]]+'”'),why);
+ if(!correct)rail.append(el('p','Best request — '+r.choices[a.correct]+' '+a.feedback[a.correct]));
+ rail.append(el('p',a.why));const check=el('div');check.id='verify';check.append(el('small','Verification question'),el('h2',a.what),el('p',a.proof));rail.append(check);
+ details(rail,a.closing,a.answer);
+ const next=el('button','Next case →');next.id='next';next.onclick=()=>{let n=rows.findIndex(x=>submitted[x.id]==null);choose(n<0?(current+1)%rows.length:n);window.scrollTo(0,0)};rail.append(next);
+ }else{
+ rail.append(el('small','Select one evidence request'),el('h2',r.question));
+ const choices=el('div');choices.id='choices';rail.append(choices);
+ const go=el('button','Commit and reveal →');go.id='commit';go.disabled=chosen==null;
+ r.choices.forEach((label,j)=>{
+ const btn=el('button');btn.append(el('b','ABC'[j]),el('span',label));btn.setAttribute('aria-pressed',String(chosen===j));
+ btn.onclick=()=>{if(pending)return;picks[r.id]=chosen=j;[...choices.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===j)));go.disabled=false};choices.append(btn)
+ });
+ const hint=el('p','You can change your selection until you commit.');hint.id='hint';rail.append(go,hint);
+ go.onclick=()=>{
+ if(pending||chosen==null)return;
+ pending=true;go.disabled=true;let file=el('script');
+ file.onload=()=>{pending=false;submitted[r.id]=chosen;choose(i,true);window.scrollTo(0,0)};
+ file.onerror=()=>{pending=false;go.disabled=false;hint.textContent='Extract the complete folder to load the explanation.'};
+ file.src='keys/'+r.id+'.js';document.head.append(file)
+ }
+ }
+}
+$('replay').onclick=()=>{player.currentTime=0;player.play().catch(()=>{})};
+$('pause').onclick=()=>{player.pause();player.currentTime=10};
+$('reset').onclick=()=>location.reload();
+rows.forEach((r,i)=>{let b=el('button');b.append(el('b',r.station),el('span'));b.onclick=()=>choose(i);$('cases').append(b)});
+choose(0);
+</script></html>

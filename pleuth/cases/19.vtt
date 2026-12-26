@@ -1,0 +1,30 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Operator · The bowl shakes at the
+same speed.
+
+00:00:03.000 --> 00:00:06.000
+Response · Was the feed steady this
+time?
+
+00:00:06.000 --> 00:00:07.833
+Test scene · Cream separator
+
+00:00:09.000 --> 00:00:11.500
+Data Crawler API reads the test
+signals.
+
+00:00:11.500 --> 00:00:14.000
+Hypothesis · Bowl fouling asymmetry
+
+00:00:14.000 --> 00:00:17.417
+Simulated work · Service the fouled
+bowl
+
+00:00:17.417 --> 00:00:20.000
+The technician compares the
+readings.
+
+00:00:20.000 --> 00:00:23.000
+Retest · 0.8 → 6.4 → 0.8
