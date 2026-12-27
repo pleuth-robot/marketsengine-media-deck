@@ -191,6 +191,7 @@ html, body {
     </div>
     <div class="top-controls">
       <a href="#pleuth" class="btn btn-accent" id="pleuthAll">Pleuth films</a>
+      <a class="btn" href="pleuth/modulo/#drive">Modulo sizes ↗</a>
       <a class="btn" href="pleuth/training/index.html">Try a case ↗</a>
       <input class="search" id="searchBox" type="search" placeholder="Search films, faults or ads…" />
       <button class="btn" id="compareBtn" onclick="toggleCompare()">Compare Rival (C)</button>
@@ -369,6 +370,7 @@ function renderSlide() {
     <div style="display:flex; flex-direction:column; gap:8px;">
       ${s.rival_src ? `<button class="btn ${showRival ? 'on' : ''}" onclick="toggleCompare()" style="justify-content:center;">${showRival ? 'Hide Rival Side-by-Side' : 'Compare Rival Media Side-by-Side'}</button>` : ''}
       ${s.id ? '<a class="btn btn-accent" href="'+s.src+'" download>Download MP4 ↓</a><button class="btn" onclick="shareFilm()">Copy film link</button>' : ''}
+      ${['follow-the-mark','one-short-pour'].includes(s.id) ? '<a class="btn" href="pleuth/modulo/#drive">Compare Modulo on the same motor ↗</a>' : ''}
       ${s.trace ? '<a class="btn" href="pleuth/traces/index.html#'+s.id+'">Practice this trace ↗</a><a class="btn" href="pleuth/traces/'+s.id+'.csv" download>Download signal CSV ↓</a>' : ''}
       ${s.exercise ? '<a class="btn" href="pleuth/training/index.html">Play the scored exercises ↗</a>' : ''}
       <button class="btn" onclick="copyCurrentBrief()" style="justify-content:center;">Copy Slide Brief for ChatGPT</button>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pleuth · Modulo at scale</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4f0;color:#0b2130;font-family:Arial,sans-serif}main,nav{max-width:1180px;margin:0 auto;padding:0 5%}
+header{background:#0c1d2b}nav,.line,.tabs{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{min-height:72px}a{color:#086553;text-underline-offset:4px}nav a{color:white;text-decoration:none;font-weight:700;font-size:14px}nav a:first-child{font-size:27px;letter-spacing:-.055em}h1{font-size:clamp(36px,5vw,63px);line-height:1;letter-spacing:-.055em;margin:12px 0 16px}p{font-size:17px;line-height:1.5;color:#394f5e;max-width:65ch;margin:0 0 20px}h2{margin:14px 0;font-size:clamp(25px,3.6vw,36px);line-height:1.12;letter-spacing:-.035em}
+.eyebrow{color:#ae401b;font:700 12px ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}.intro{padding:36px 0 8px}.pdf{font-weight:700;display:inline-block;color:#fff;background:#0c574d;text-decoration:none;padding:14px 21px;border-radius:6px}
+.tabs{justify-content:flex-start;gap:4px;border-bottom:1px solid #bfcbcd;margin-top:12px}button{font:inherit;font-size:15px;font-weight:600;cursor:pointer;background:transparent;border:0;border-bottom:3px solid transparent;padding:14px 15px;color:#526774}button[aria-pressed=true]{color:#0b2130;border-color:#e66326}button:hover{background:#e9ede8}
+.grid,.details{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}figure{margin:0;background:white;border:1px solid #d9e1de;border-radius:10px;overflow:hidden}figcaption{padding:16px 19px;display:flex;justify-content:space-between;gap:6px;font-size:18px;flex-wrap:wrap;align-items:center}figcaption span{font:700 15px ui-monospace,monospace;color:#09634e}
+.view{height:clamp(235px,34vw,382px);width:100%;display:flex;justify-content:center;align-items:flex-end;background:linear-gradient(to top,#dbe2df 0 2.94%,transparent 2.94%),repeating-linear-gradient(to top,#fbfcfb 0 calc(5.88235% - 1px),#e6ece9 calc(5.88235% - 1px) 5.88235%) 0 2.94%}
+.view img{width:100%;height:100%;object-fit:contain}.grid.drive .view{height:auto;aspect-ratio:1.6;background:white}.grid.drive img{display:block;width:100%}
+.jump{display:block;padding:15px 19px;border-top:1px solid #e5ebe9;font-size:14px;font-weight:600}.note{font-size:14px;color:#516675;margin-top:8px;max-width:none}.details{margin-top:26px;border-top:1px solid #bac9c6;padding-top:30px;gap:40px;align-items:center}.details img{width:100%;max-width:248px;display:block;margin:auto}.details figure{padding:15px;position:relative}dl{margin:18px 0}dl div{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #cbd5d2;padding:12px 0;gap:8px}dt,dd{font-size:15px;margin:0}dd{font-weight:bold;text-align:right}footer{border-top:1px solid #bac9c6;margin:36px 0;padding-top:18px;font-size:14px;line-height:1.5;color:#445e6b}
+@media(max-width:675px){.intro{padding-top:28px}.details{grid-template-columns:1fr;gap:22px}.grid{gap:8px}.line{gap:0}.pdf{margin-bottom:14px}.view{height:58vw}.grid.drive{grid-template-columns:1fr}figcaption{padding:12px}figcaption span{font-size:13px}button{font-size:14px;padding:13px 8px}.jump{font-size:13px;padding:12px}.details figure img{max-width:190px}.note{font-size:14px}p{font-size:16px}nav{min-height:62px}}
+</style>
+</head><body>
+<header><nav><a href="../../#pleuth">Pleuth</a><a href="../../#pleuth">All films ↗</a></nav></header>
+<main>
+<section class="intro">
+<div class="eyebrow">Modulo &nbsp; / &nbsp; Hardware reference</div>
+<div class="line"><h1>See both sizes.</h1><a class="pdf" href="Modulo-connection-scale.pdf">Get the 1:1 PDF ↓</a></div>
+<p>The short Modulo is 60.097 mm lower. Both versions share the same plate size. Switch views to compare them on the same motor.</p>
+</section>
+<div class="tabs" role="group" aria-label="Projection">
+<button aria-pressed="true" data-view="front">Front</button>
+<button aria-pressed="false" data-view="angle">Three-quarter</button>
+<button aria-pressed="false" data-view="drive">On the motor</button>
+</div>
+<div class="grid" id="views">
+<figure><figcaption><b>Long</b><span>150.210 mm</span></figcaption>
+<div class="view"><img src="long.png" data-sensor="long" alt="Long Modulo from the front"></div>
+<a class="jump" href="../films/one-short-pour.mp4#t=13,17">Bottling line · 0:13 ↗</a></figure>
+<figure><figcaption><b>Short</b><span>90.113 mm</span></figcaption>
+<div class="view"><img src="short.png" data-sensor="short" alt="Short Modulo from the front"></div>
+<a class="jump" href="../films/follow-the-mark.mp4#t=12,17">Grocery line · 0:12 ↗</a></figure>
+</div>
+<p class="note" id="note" aria-live="polite"></p>
+<section class="details" id="interface">
+<figure><img src="underside.png" alt="Perforated aluminum bottom plate with two enclosure fasteners aligned along the long axis"><figcaption><b>Bottom plate</b><span>60 × 80 mm</span></figcaption></figure>
+<div><div class="eyebrow">Interface &nbsp; / &nbsp; Underside</div>
+<h2>What meets the motor?</h2>
+<p>The two silver heads belong to the enclosure. They sit slightly below the plate face in both CAD assemblies.</p>
+<dl><div><dt>Plate thickness</dt><dd>2 mm</dd></div><div><dt>Fastener centre spacing</dt><dd>60 mm</dd></div><div><dt>Projection below the plate</dt><dd>0.210 mm</dd></div></dl>
+<p class="note">The actual attachment is still open. Neither model specifies a motor bolt pattern or shows a fitted magnet. Use the motor and adapter drawings for installation.</p>
+</div></section>
+<footer>CAD visualization · The motor is illustrative. For a physical size check, print the US Letter PDF at 100% and measure its 50 mm bar. Screen dimensions vary by device.</footer>
+</main>
+<script>
+const views=document.querySelector('#views'),buttons=[...document.querySelectorAll('button[data-view]')];
+const names={front:'front view',angle:'three-quarter view',drive:'on the reference motor'};
+const notes={front:'Orthographic front views at one scale. Overall height includes the buttons and the lowest underside features.',angle:'Same angle and magnification for both assemblies. The display windows are shown unpowered.',drive:'Both renders use the same motor, camera and pad. These are size comparisons only. The linked films show separate applications.'};
+function update(){
+ const key=location.hash.slice(1);const v=Object.hasOwn(names,key)?key:'front';
+ views.classList.toggle('drive',v==='drive');
+ for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.view===v));
+ for(const img of views.querySelectorAll('img')){
+   img.src=img.dataset.sensor+(v==='front'?'':'-'+v)+'.png';
+   img.alt=img.dataset.sensor+' Modulo, '+names[v];
+ }
+ document.querySelector('#note').textContent=notes[v];
+}
+buttons.forEach(button=>button.onclick=()=>{location.hash=button.dataset.view});
+window.addEventListener('hashchange',update);update();
+</script></body></html>
