@@ -13,6 +13,18 @@ const PLEUTH = [
  },
  {
   "type": "video",
+  "id": "motor-retest-modulo-corrected",
+  "group": "Pleuth · Field films",
+  "ratio": "1920×1080 · 125.25 s",
+  "title": "Fault to fix · The motor retest",
+  "sub": "Plant Crawler and Modulo · What does the crew measure after a bearing repair?",
+  "meta": "The technician checks the same motor before and after the repair. A second sequence shows Plant Crawler moving motor parts and placing a sensor on a pump. This illustrative demo uses staged and AI-generated scenes. The retest matches Modulo to the 15 cm placement shot. The figures shown are examples.",
+  "src": "pleuth/films/motor-retest-modulo-corrected.mp4",
+  "thumb": "pleuth/films/motor-retest-modulo-corrected.jpg",
+  "captions": "pleuth/films/motor-retest-modulo-corrected.vtt"
+ },
+ {
+  "type": "video",
   "id": "one-short-pour",
   "group": "Pleuth · Field films",
   "ratio": "1280×720 · 49 s",
