@@ -73,6 +73,42 @@ const PLEUTH = [
  },
  {
   "type": "video",
+  "id": "crawler-tote",
+  "group": "Pleuth · Field films",
+  "ratio": "1280×720 · 34 s",
+  "title": "The bearing kit handoff",
+  "sub": "Automotive · What keeps the teal tote level while the third arm loads it?",
+  "meta": "Two grippers lift the tote by its handles. The conveyor moves it 40 cm toward the base arm, which seats a bearing kit. Follow the load across a 3.8 m simulated aisle. MuJoCo replay with simulated contacts and a constrained travel axis. Hardware and autonomous navigation remain unverified.",
+  "src": "pleuth/films/crawler-tote.mp4",
+  "thumb": "pleuth/films/crawler-tote.jpg",
+  "captions": "pleuth/films/crawler-tote.vtt"
+ },
+ {
+  "type": "video",
+  "id": "crawler-case",
+  "group": "Pleuth · Field films",
+  "ratio": "1280×720 · 34 s",
+  "title": "The relay in the blue case",
+  "sub": "Electronics · Watch the conveyor line up the case with the green relay module.",
+  "meta": "The parallel grippers release the case before the belt advances. The third arm seats the module. Plant Crawler carries both 3.1 m, then the gantry unloads the case. MuJoCo replay with simulated contacts and a constrained travel axis. Hardware and autonomous navigation remain unverified.",
+  "src": "pleuth/films/crawler-case.mp4",
+  "thumb": "pleuth/films/crawler-case.jpg",
+  "captions": "pleuth/films/crawler-case.vtt"
+ },
+ {
+  "type": "video",
+  "id": "crawler-box",
+  "group": "Pleuth · Field films",
+  "ratio": "1280×720 · 34 s",
+  "title": "One last accessory",
+  "sub": "Distribution · The box is on board. Where does the orange pack go?",
+  "meta": "The third arm adds the pack to the box while the gantry is clear. After a 4.4 m crossing, both grippers lift the loaded box onto the receiving table. MuJoCo replay with simulated contacts and a constrained travel axis. Hardware and autonomous navigation remain unverified.",
+  "src": "pleuth/films/crawler-box.mp4",
+  "thumb": "pleuth/films/crawler-box.jpg",
+  "captions": "pleuth/films/crawler-box.vtt"
+ },
+ {
+  "type": "video",
   "id": "where-the-roll-slips",
   "group": "Pleuth · Field films",
   "ratio": "1920×1080 · 40 s",
