@@ -61,6 +61,18 @@ const PLEUTH = [
  },
  {
   "type": "video",
+  "id": "three-tools-under-load",
+  "group": "Pleuth · Field films",
+  "ratio": "1920×1080 · 8 s",
+  "title": "Three tools under load",
+  "sub": "Plant Crawler · Two parallel grippers, one three-finger pinch hand. Watch the space under each block.",
+  "meta": "Four synchronized views of one MuJoCo simulation. The two gantry tools use simplified 2F-85 linkages. The base arm uses a generic three-finger pinch hand. Each block weighs 80 g. All seven pads maintained contact for the measured half-second hold. This offline test uses joint servos and friction. Hardware performance and live MoveIt execution remain unverified.",
+  "src": "pleuth/films/three-tools-under-load.mp4",
+  "thumb": "pleuth/films/three-tools-under-load.jpg",
+  "captions": "pleuth/films/three-tools-under-load.vtt"
+ },
+ {
+  "type": "video",
   "id": "where-the-roll-slips",
   "group": "Pleuth · Field films",
   "ratio": "1920×1080 · 40 s",
