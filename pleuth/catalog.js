@@ -37,6 +37,42 @@ const PLEUTH = [
  },
  {
   "type": "video",
+  "id": "spindle-twelve",
+  "group": "Pleuth · Field films",
+  "ratio": "1920×1080 · 40 s",
+  "title": "The sound of spindle twelve",
+  "sub": "Textiles · One spindle sounds different. Can you hear which one?",
+  "meta": "Illustrative simulation using Pleuth CAD, AI-generated plant scenes, synthetic readings and reconstructed software screens. Data Crawler API shows steady line speed. Modulo picks up repeated impacts. Troubleshoot Agent points to the bearing, Maintenance Agent records the approved change and Plant Crawler stages the spindle kit.",
+  "src": "pleuth/films/spindle-twelve.mp4",
+  "thumb": "pleuth/films/spindle-twelve.jpg",
+  "captions": "pleuth/films/spindle-twelve.vtt"
+ },
+ {
+  "type": "video",
+  "id": "the-empty-pick",
+  "group": "Pleuth · Field films",
+  "ratio": "1920×1080 · 40 s",
+  "title": "The empty pick",
+  "sub": "Dairy packaging · Watch the top carton. The head comes up empty.",
+  "meta": "Illustrative simulation using Pleuth CAD, AI-generated plant scenes, synthetic readings and reconstructed software screens. Data Crawler API flags the vacuum drop. Modulo checks pump sound. Troubleshoot Agent points to a possible leak. The technician approves a replacement in Maintenance Agent, and Plant Crawler brings the spare.",
+  "src": "pleuth/films/the-empty-pick.mp4",
+  "thumb": "pleuth/films/the-empty-pick.jpg",
+  "captions": "pleuth/films/the-empty-pick.vtt"
+ },
+ {
+  "type": "video",
+  "id": "where-the-roll-slips",
+  "group": "Pleuth · Field films",
+  "ratio": "1920×1080 · 40 s",
+  "title": "Where the roll slips",
+  "sub": "Paper converting · The drive says 180 rpm. The paper says otherwise.",
+  "meta": "Illustrative simulation using Pleuth CAD, AI-generated plant scenes, synthetic readings and reconstructed software screens. Data Crawler API compares drive and core speed. Modulo checks the drive. Troubleshoot Agent points to the chuck. Maintenance Agent records the job and Plant Crawler delivers the tools. Witness marks replay at 1/25 speed.",
+  "src": "pleuth/films/where-the-roll-slips.mp4",
+  "thumb": "pleuth/films/where-the-roll-slips.jpg",
+  "captions": "pleuth/films/where-the-roll-slips.vtt"
+ },
+ {
+  "type": "video",
   "id": "trailer",
   "group": "Pleuth · Trailer",
   "ratio": "1280×720 · 43 s",
