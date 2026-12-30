@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.002
+The line stopped. No alarm. No reason.
+
+00:00:03.852 --> 00:00:05.455
+The machine just sits there,
+
+00:00:05.455 --> 00:00:07.116
+so somebody cycles the power.
+
+00:00:07.666 --> 00:00:09.111
+The step number is frozen.
+
+00:00:09.111 --> 00:00:11.000
+The sensor flickered for a moment,
+
+00:00:11.000 --> 00:00:12.445
+and the program missed it.
+
+00:00:13.445 --> 00:00:15.562
+Hold the event, and add a step alarm
+
+00:00:15.562 --> 00:00:17.562
+that names what it is waiting for.
+

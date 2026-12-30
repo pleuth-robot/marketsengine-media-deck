@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.142
+Robot ready. Conveyor ready.
+
+00:00:02.142 --> 00:00:03.087
+Nothing moves.
+
+00:00:03.937 --> 00:00:05.274
+Both sides say ready,
+
+00:00:05.274 --> 00:00:07.628
+and the robot program gets the blame.
+
+00:00:08.178 --> 00:00:10.194
+Each side is waiting for the other
+
+00:00:10.194 --> 00:00:11.677
+to drop its signal first.
+
+00:00:12.677 --> 00:00:14.773
+Fix the order and add a timeout.
+
+00:00:14.773 --> 00:00:16.346
+Then test every restart.
+
