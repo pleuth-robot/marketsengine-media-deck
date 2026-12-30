@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:01.999
+Two products. One space.
+
+00:00:02.599 --> 00:00:04.497
+Products collide at the transfer,
+
+00:00:04.497 --> 00:00:06.567
+so they check the mechanical timing.
+
+00:00:07.067 --> 00:00:10.156
+The axis updates late whenever a report runs.
+
+00:00:10.156 --> 00:00:11.803
+The task is overrunning.
+
+00:00:12.353 --> 00:00:14.586
+Move the report to a slower task.
+
+00:00:14.586 --> 00:00:16.684
+Then confirm zero late updates.
+

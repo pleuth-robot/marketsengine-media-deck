@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:01.806
+The old drive ran fine.
+
+00:00:01.806 --> 00:00:03.023
+The new one trips.
+
+00:00:03.623 --> 00:00:05.064
+It trips within a second,
+
+00:00:05.064 --> 00:00:06.909
+so the new drive must be faulty.
+
+00:00:07.409 --> 00:00:09.491
+Take the motor lead off and it runs.
+
+00:00:09.491 --> 00:00:10.995
+The long cable is too much
+
+00:00:10.995 --> 00:00:13.019
+for its higher switching frequency.
+
+00:00:13.569 --> 00:00:16.886
+Set the frequency for the cable length, or add a filter.
+
+00:00:16.886 --> 00:00:18.071
+Then start it again.
+

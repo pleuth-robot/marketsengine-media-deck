@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.533
+The generator test that stops the plant.
+
+00:00:03.133 --> 00:00:05.099
+Half the line trips every month,
+
+00:00:05.099 --> 00:00:07.250
+so the generator must be too small.
+
+00:00:07.750 --> 00:00:10.489
+The spike comes at the transfer, not at the load.
+
+00:00:10.489 --> 00:00:12.054
+It switches out of step with
+
+00:00:12.054 --> 00:00:13.787
+motors that are still spinning.
+
+00:00:14.337 --> 00:00:16.668
+Add a delay or an in-phase transfer.
+
+00:00:16.668 --> 00:00:18.028
+Then repeat the test.
+

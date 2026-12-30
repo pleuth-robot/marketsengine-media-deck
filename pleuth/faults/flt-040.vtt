@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.127
+Healthy link. Frozen data.
+
+00:00:02.727 --> 00:00:04.915
+The gantry follows an old command,
+
+00:00:04.915 --> 00:00:06.781
+and the logic gets the blame.
+
+00:00:07.281 --> 00:00:10.059
+The link is green, but the heartbeat stopped.
+
+00:00:10.059 --> 00:00:12.529
+The gateway is repeating its last value.
+
+00:00:13.079 --> 00:00:15.289
+Check the heartbeat in both directions,
+
+00:00:15.289 --> 00:00:17.047
+and stop safely when it stalls.
+

@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:01.911
+The contactor opens.
+
+00:00:01.911 --> 00:00:03.322
+The PLC restarts.
+
+00:00:03.922 --> 00:00:07.229
+Random restarts, so a new PLC is on order.
+
+00:00:07.729 --> 00:00:10.585
+Each one happens as a big contactor opens.
+
+00:00:10.585 --> 00:00:12.422
+Its coil has no suppressor.
+
+00:00:12.972 --> 00:00:13.455
+Fit one.
+
+00:00:13.455 --> 00:00:16.535
+Then watch the supply on a scope while it switches.
+

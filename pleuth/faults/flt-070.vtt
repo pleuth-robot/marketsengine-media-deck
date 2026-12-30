@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.087
+Two sensors. The logic trusts the wrong one.
+
+00:00:03.687 --> 00:00:05.636
+The plant trips on a good process,
+
+00:00:05.636 --> 00:00:07.527
+and everyone hunts for the upset.
+
+00:00:08.027 --> 00:00:10.156
+Sensor B is below its live range.
+
+00:00:10.156 --> 00:00:13.446
+It has failed, and the logic still counts its vote.
+
+00:00:13.996 --> 00:00:16.313
+Reject failed signals before voting.
+
+00:00:16.313 --> 00:00:17.793
+Then test each failure.
+

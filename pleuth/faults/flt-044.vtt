@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.661
+One switch reboots. The plant waits.
+
+00:00:03.261 --> 00:00:05.523
+One small restart stops everything,
+
+00:00:05.523 --> 00:00:07.527
+so they check its power supply.
+
+00:00:08.027 --> 00:00:09.607
+The network needs longer
+
+00:00:09.607 --> 00:00:11.846
+to recover than the I/O will wait.
+
+00:00:12.396 --> 00:00:14.107
+Use a faster ring protocol.
+
+00:00:14.107 --> 00:00:16.577
+Then open one link in a planned window.
+

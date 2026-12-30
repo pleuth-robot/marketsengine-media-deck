@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.023
+The cameras start. The I/O stops.
+
+00:00:03.623 --> 00:00:05.724
+Timeouts at the start of each batch,
+
+00:00:05.724 --> 00:00:07.591
+so they blame a slow controller.
+
+00:00:08.091 --> 00:00:10.400
+The camera traffic floods every port,
+
+00:00:10.400 --> 00:00:12.273
+even the ones with no cameras.
+
+00:00:12.823 --> 00:00:14.286
+Manage the group traffic,
+
+00:00:14.286 --> 00:00:16.510
+or give the cameras their own network.
+
+00:00:16.510 --> 00:00:17.623
+Then start a batch.
+

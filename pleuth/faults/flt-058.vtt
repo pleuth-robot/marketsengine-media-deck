@@ -1,0 +1,20 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.277
+Third processor. Same fault.
+
+00:00:02.877 --> 00:00:05.906
+They have replaced it twice, and a third is on order.
+
+00:00:06.406 --> 00:00:09.284
+The rack voltage dips when the outputs switch on.
+
+00:00:09.284 --> 00:00:10.929
+The power supply is failing.
+
+00:00:11.479 --> 00:00:14.274
+Replace the supply and check the power budget.
+
+00:00:14.274 --> 00:00:16.279
+Then switch every output at once.
+

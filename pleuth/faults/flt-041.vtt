@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.255
+A blip. Then last week's speed.
+
+00:00:02.855 --> 00:00:05.218
+The line runs slow after a power blip,
+
+00:00:05.218 --> 00:00:07.207
+and the operator gets the blame.
+
+00:00:07.707 --> 00:00:10.060
+The drive reloaded its stored value.
+
+00:00:10.060 --> 00:00:12.870
+The PLC only writes when something changes.
+
+00:00:13.420 --> 00:00:15.331
+Write the important values again
+
+00:00:15.331 --> 00:00:17.303
+on reconnect, and read them back.
+

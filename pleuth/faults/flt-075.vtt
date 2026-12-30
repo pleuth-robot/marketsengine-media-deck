@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.533
+The fix for power factor broke the power.
+
+00:00:03.133 --> 00:00:05.219
+Hot capacitors and nuisance trips,
+
+00:00:05.219 --> 00:00:07.122
+so they replace the capacitors.
+
+00:00:07.622 --> 00:00:10.546
+The harmonics climb the moment a step switches in.
+
+00:00:10.546 --> 00:00:12.827
+The bank is resonating with the drives.
+
+00:00:13.377 --> 00:00:15.282
+Detune it or take the step out.
+
+00:00:15.282 --> 00:00:16.449
+Then measure again.
+
