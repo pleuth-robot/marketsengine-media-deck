@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:01.268
+Three machines.
+
+00:00:01.268 --> 00:00:02.817
+Three different stories.
+
+00:00:03.537 --> 00:00:07.697
+Every controller keeps its own clock and its own version of the night.
+
+00:00:08.147 --> 00:00:11.234
+Data Crawler reads the PLC and the MES,
+
+00:00:11.234 --> 00:00:13.609
+and puts them on one timeline.
+
+00:00:14.059 --> 00:00:16.149
+Now you can see what moved first.
+
+00:00:16.599 --> 00:00:19.479
+It reads. It never writes to your controls.
+
+00:00:19.929 --> 00:00:22.340
+What would your line look like on one clock?
+
