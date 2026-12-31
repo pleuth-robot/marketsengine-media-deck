@@ -1,6 +1,66 @@
 const PLEUTH = [
  {
   "type": "video",
+  "id": "mov-bag",
+  "group": "Pleuth · Fault to fix, robot in motion",
+  "ratio": "1280×720 · 62 s",
+  "title": "No bag. It says jam.",
+  "sub": "Airport baggage. Found: Bracket worked loose. Eye sees the rail. Fixed: New bracket, two bolts, eye re-aimed.",
+  "meta": "All five products. The robot scenes are AI-generated video driven by the motion of the CAD robot. Concept robot, synthetic data. Results are example numbers, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/mov-bag.mp4",
+  "thumb": "pleuth/fixes/mov-bag.jpg",
+  "captions": "pleuth/fixes/mov-bag.vtt"
+ },
+ {
+  "type": "video",
+  "id": "mov-choc",
+  "group": "Pleuth · Fault to fix, robot in motion",
+  "ratio": "1280×720 · 53 s",
+  "title": "One cold spot",
+  "sub": "Chocolate factory. Found: Heater relay for zone 4 failed. Fixed: New relay. Low temperature alert added.",
+  "meta": "All five products. The robot scenes are AI-generated video driven by the motion of the CAD robot. Concept robot, synthetic data. Results are example numbers, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/mov-choc.mp4",
+  "thumb": "pleuth/fixes/mov-choc.jpg",
+  "captions": "pleuth/fixes/mov-choc.vtt"
+ },
+ {
+  "type": "video",
+  "id": "mov-cem",
+  "group": "Pleuth · Fault to fix, robot in motion",
+  "ratio": "1280×720 · 58 s",
+  "title": "Click. Click. Nothing.",
+  "sub": "Cement works. Found: Rubber torn inside valve nine. Fixed: One new rubber, not twelve.",
+  "meta": "All five products. The robot scenes are AI-generated video driven by the motion of the CAD robot. Concept robot, synthetic data. Results are example numbers, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/mov-cem.mp4",
+  "thumb": "pleuth/fixes/mov-cem.jpg",
+  "captions": "pleuth/fixes/mov-cem.vtt"
+ },
+ {
+  "type": "video",
+  "id": "mov-press",
+  "group": "Pleuth · Fault to fix, robot in motion",
+  "ratio": "1280×720 · 54 s",
+  "title": "It blurs when the door shuts",
+  "sub": "Newspaper printing. Found: Tension cable crushed by the door. Fixed: New cable, routed over the frame.",
+  "meta": "All five products. The robot scenes are AI-generated video driven by the motion of the CAD robot. Concept robot, synthetic data. Results are example numbers, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/mov-press.mp4",
+  "thumb": "pleuth/fixes/mov-press.jpg",
+  "captions": "pleuth/fixes/mov-press.vtt"
+ },
+ {
+  "type": "video",
+  "id": "mov-coffee",
+  "group": "Pleuth · Fault to fix, robot in motion",
+  "ratio": "1280×720 · 54 s",
+  "title": "Every twenty two minutes",
+  "sub": "Coffee roasting. Found: Soot on the flame sensor lens. Fixed: New sensor. Weekly wipe added.",
+  "meta": "All five products. The robot scenes are AI-generated video driven by the motion of the CAD robot. Concept robot, synthetic data. Results are example numbers, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/mov-coffee.mp4",
+  "thumb": "pleuth/fixes/mov-coffee.jpg",
+  "captions": "pleuth/fixes/mov-coffee.vtt"
+ },
+ {
+  "type": "video",
   "id": "ftf-dairy",
   "group": "Pleuth · Fault to fix, 20 plants",
   "ratio": "1280×720 · 63 s",
