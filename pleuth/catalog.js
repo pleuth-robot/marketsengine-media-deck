@@ -1,6 +1,324 @@
 const PLEUTH = [
  {
   "type": "video",
+  "id": "real-017",
+  "group": "Pleuth · Mining and boiler room",
+  "ratio": "1920×1080 · 21 s",
+  "title": "017 · It only trips when it rains.",
+  "sub": "Open-pit mining. Drives and motors. First guess: drive sensitivity.",
+  "meta": "Real cause: Water entering the motor junction box. Constructed scenario with synthetic data. AI-generated scene. Draft for engineering review.",
+  "src": "pleuth/real/real-017.mp4",
+  "thumb": "pleuth/real/real-017.jpg",
+  "captions": "pleuth/real/real-017.vtt",
+  "post": "It only trips when it rains.\n\nGround fault, dry day, no fault. The drive must be too sensitive.\n\nThe insulation drops when it is wet. Water is getting into the motor junction box.\n\nDry it, reseal it, replace the gland. Then test the insulation again.\n\nHave you seen this one? How did you find it?\n\nBring us one fault: pleuth.com\n\nConstructed scenario with synthetic data. AI-generated scene."
+ },
+ {
+  "type": "video",
+  "id": "real-111",
+  "group": "Pleuth · Mining and boiler room",
+  "ratio": "1920×1080 · 19 s",
+  "title": "111 · Nine good starts. One lockout.",
+  "sub": "Hospital boiler room. Process and balance of plant. First guess: flame detector.",
+  "meta": "Real cause: Slow gas valve and a tight ignition window. Constructed scenario with synthetic data. AI-generated scene. Draft for engineering review.",
+  "src": "pleuth/real/real-111.mp4",
+  "thumb": "pleuth/real/real-111.jpg",
+  "captions": "pleuth/real/real-111.vtt",
+  "post": "Nine good starts. One lockout.\n\nIt lights on the retry, so they clean the flame detector.\n\nThe gas valve is slow, and the ignition window is tight.\n\nHave qualified staff service the valve. Then prove ten starts.\n\nHave you seen this one? How did you find it?\n\nBring us one fault: pleuth.com\n\nConstructed scenario with synthetic data. AI-generated scene."
+ },
+ {
+  "type": "video",
+  "id": "real-017v",
+  "group": "Pleuth · Mining and boiler room vertical",
+  "ratio": "720×1280 · 21 s",
+  "title": "017 · It only trips when it rains.",
+  "sub": "Open-pit mining. Drives and motors. First guess: drive sensitivity.",
+  "meta": "Real cause: Water entering the motor junction box. Constructed scenario with synthetic data. AI-generated scene. Draft for engineering review.",
+  "src": "pleuth/real/real-017v.mp4",
+  "thumb": "pleuth/real/real-017v.jpg",
+  "captions": "pleuth/real/real-017v.vtt",
+  "post": "It only trips when it rains.\n\nGround fault, dry day, no fault. The drive must be too sensitive.\n\nThe insulation drops when it is wet. Water is getting into the motor junction box.\n\nDry it, reseal it, replace the gland. Then test the insulation again.\n\nHave you seen this one? How did you find it?\n\nBring us one fault: pleuth.com\n\nConstructed scenario with synthetic data. AI-generated scene."
+ },
+ {
+  "type": "video",
+  "id": "real-111v",
+  "group": "Pleuth · Mining and boiler room vertical",
+  "ratio": "720×1280 · 19 s",
+  "title": "111 · Nine good starts. One lockout.",
+  "sub": "Hospital boiler room. Process and balance of plant. First guess: flame detector.",
+  "meta": "Real cause: Slow gas valve and a tight ignition window. Constructed scenario with synthetic data. AI-generated scene. Draft for engineering review.",
+  "src": "pleuth/real/real-111v.mp4",
+  "thumb": "pleuth/real/real-111v.jpg",
+  "captions": "pleuth/real/real-111v.vtt",
+  "post": "Nine good starts. One lockout.\n\nIt lights on the retry, so they clean the flame detector.\n\nThe gas valve is slow, and the ignition window is tight.\n\nHave qualified staff service the valve. Then prove ten starts.\n\nHave you seen this one? How did you find it?\n\nBring us one fault: pleuth.com\n\nConstructed scenario with synthetic data. AI-generated scene."
+ },
+ {
+  "type": "image",
+  "id": "c-real-017",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "It only trips when it rains.",
+  "sub": "Open pit mining. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-017-1.jpg",
+  "thumb": "pleuth/carousels/real-017-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-017-1.jpg",
+   "pleuth/carousels/real-017-2.jpg",
+   "pleuth/carousels/real-017-3.jpg",
+   "pleuth/carousels/real-017-4.jpg",
+   "pleuth/carousels/real-017-5.jpg"
+  ],
+  "post": "It only trips when it rains.\n\nGround fault on the wet days. Nothing on the dry ones. So the drive gets blamed.\n\nPut the rain next to the insulation reading and it stops being a mystery. The reading falls when it is wet and recovers when it dries. Water is getting into the motor junction box.\n\nDry it, reseal it, replace the gland. Then test the insulation again, on a wet day.\n\nWhat is your plant's weather fault?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-062",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "The trend looks perfect. The product is burnt.",
+  "sub": "Dairy. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-062-1.jpg",
+  "thumb": "pleuth/carousels/real-062-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-062-1.jpg",
+   "pleuth/carousels/real-062-2.jpg",
+   "pleuth/carousels/real-062-3.jpg",
+   "pleuth/carousels/real-062-4.jpg",
+   "pleuth/carousels/real-062-5.jpg"
+  ],
+  "post": "The trend looks perfect. The product is burnt.\n\nA flat temperature line feels like good news. Here it was the clue.\n\nThe heater kept climbing and the probe never reacted. It had slipped out of its well and was measuring the wrong thing, very steadily.\n\nRefit it, lock it in place, and check it with a second probe.\n\nWhich sensor on your line would you trust too long?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-111",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Nine good starts. One lockout.",
+  "sub": "Hospital boiler room. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-111-1.jpg",
+  "thumb": "pleuth/carousels/real-111-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-111-1.jpg",
+   "pleuth/carousels/real-111-2.jpg",
+   "pleuth/carousels/real-111-3.jpg",
+   "pleuth/carousels/real-111-4.jpg",
+   "pleuth/carousels/real-111-5.jpg"
+  ],
+  "post": "Nine good starts. One lockout.\n\nIt lights on the retry, so someone cleans the flame detector. Again.\n\nLook at the gas valve opening time across ten starts. One start in ten, the valve is slow, and the ignition window closes first.\n\nHave qualified staff service the valve. Then prove ten starts in a row.\n\nHow many retries before you call it a fault?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-080",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "A weld here. A ghost part there.",
+  "sub": "Automotive body shop. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-080-1.jpg",
+  "thumb": "pleuth/carousels/real-080-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-080-1.jpg",
+   "pleuth/carousels/real-080-2.jpg",
+   "pleuth/carousels/real-080-3.jpg",
+   "pleuth/carousels/real-080-4.jpg",
+   "pleuth/carousels/real-080-5.jpg"
+  ],
+  "post": "A weld here. A ghost part there.\n\nThe sensor sees parts that are not there. It has been replaced twice.\n\nLine up the false signals with the welder in the next cell and they match, one for one. The weld current is coming home through the conveyor frame.\n\nFix the weld return path. Then check the frame with a current clamp.\n\nEver replaced a good sensor twice?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-098",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Empty, it runs straight.",
+  "sub": "Cement plant. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-098-1.jpg",
+  "thumb": "pleuth/carousels/real-098-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-098-1.jpg",
+   "pleuth/carousels/real-098-2.jpg",
+   "pleuth/carousels/real-098-3.jpg",
+   "pleuth/carousels/real-098-4.jpg",
+   "pleuth/carousels/real-098-5.jpg"
+  ],
+  "post": "Empty, it runs straight.\n\nThe belt wanders and spills, so they cut a new splice. It still wanders.\n\nIt only happens with a load on it. The chute is dropping material to one side.\n\nCenter the load. Then check it at full rate.\n\nWhat does your belt do that it never does empty?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-028",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "One bad pack. Every roll change.",
+  "sub": "Pharma packing. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-028-1.jpg",
+  "thumb": "pleuth/carousels/real-028-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-028-1.jpg",
+   "pleuth/carousels/real-028-2.jpg",
+   "pleuth/carousels/real-028-3.jpg",
+   "pleuth/carousels/real-028-4.jpg",
+   "pleuth/carousels/real-028-5.jpg"
+  ],
+  "post": "One bad pack. Every roll change.\n\nOne reject after each roll change, and the camera gets the blame.\n\nThe error follows the splice. The sensor is reading the splice tape as a print mark.\n\nAdd a window that ignores double marks. Then test ten splices.\n\nWhat fault always shows up right after a changeover?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-089",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Slower every hour.",
+  "sub": "Steel forging. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-089-1.jpg",
+  "thumb": "pleuth/carousels/real-089-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-089-1.jpg",
+   "pleuth/carousels/real-089-2.jpg",
+   "pleuth/carousels/real-089-3.jpg",
+   "pleuth/carousels/real-089-4.jpg",
+   "pleuth/carousels/real-089-5.jpg"
+  ],
+  "post": "Slower every hour.\n\nThe press loses speed through the day, so they plan a new pump.\n\nCycle time rises with the oil temperature. The cooler is fouled, the oil thins, and it leaks past the seals.\n\nClean the cooler. Then look for a flat line through the hottest hours.\n\nWould you have ordered the pump?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-042",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "It stops at the same doorway.",
+  "sub": "Distribution center. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-042-1.jpg",
+  "thumb": "pleuth/carousels/real-042-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-042-1.jpg",
+   "pleuth/carousels/real-042-2.jpg",
+   "pleuth/carousels/real-042-3.jpg",
+   "pleuth/carousels/real-042-4.jpg",
+   "pleuth/carousels/real-042-5.jpg"
+  ],
+  "post": "It stops at the same doorway.\n\nA driverless truck stops at one dock door, so they clean the scanner.\n\nThe Wi-Fi signal dips at that exact spot. The truck is switching between two access points, and it takes longer than its watchdog allows.\n\nAdjust the coverage. Then drive it through that door twenty times.\n\nWhere is the dead spot in your building?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-041",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "A blip. Then last week's speed.",
+  "sub": "Bottling. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-041-1.jpg",
+  "thumb": "pleuth/carousels/real-041-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-041-1.jpg",
+   "pleuth/carousels/real-041-2.jpg",
+   "pleuth/carousels/real-041-3.jpg",
+   "pleuth/carousels/real-041-4.jpg",
+   "pleuth/carousels/real-041-5.jpg"
+  ],
+  "post": "A blip. Then last week's speed.\n\nThe line runs slow after a power blip, and the operator gets the blame.\n\nThe PLC still shows the right speed. The drive does not. It reloaded its stored value, and the PLC only writes when something changes.\n\nWrite the important values again on reconnect, and read them back.\n\nHas an operator ever taken the blame for a parameter?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-067",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Acid all night long.",
+  "sub": "Water treatment. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-067-1.jpg",
+  "thumb": "pleuth/carousels/real-067-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-067-1.jpg",
+   "pleuth/carousels/real-067-2.jpg",
+   "pleuth/carousels/real-067-3.jpg",
+   "pleuth/carousels/real-067-4.jpg",
+   "pleuth/carousels/real-067-5.jpg"
+  ],
+  "post": "Acid all night long.\n\nAcid use has tripled, so they strip the dosing pump.\n\nThe pump is doing what it is told. The pH probe is coated and answers minutes late, so the loop keeps adding.\n\nClean or replace the probe. Then put a hard limit on the dose.\n\nWhen did someone last clean your probes?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-013",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "It only trips when you stop it fast.",
+  "sub": "Paper mill. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-013-1.jpg",
+  "thumb": "pleuth/carousels/real-013-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-013-1.jpg",
+   "pleuth/carousels/real-013-2.jpg",
+   "pleuth/carousels/real-013-3.jpg",
+   "pleuth/carousels/real-013-4.jpg",
+   "pleuth/carousels/real-013-5.jpg"
+  ],
+  "post": "It only trips when you stop it fast.\n\nOvervoltage on every fast stop. They call the power company.\n\nThe voltage only climbs while it brakes. The braking resistor is open, so the energy has nowhere to go.\n\nLock out and replace the resistor. Then repeat a stop with a full roll.\n\nWhat only fails on the way down?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-057",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Eight temperatures. One moved wire.",
+  "sub": "Plastics extrusion. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-057-1.jpg",
+  "thumb": "pleuth/carousels/real-057-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-057-1.jpg",
+   "pleuth/carousels/real-057-2.jpg",
+   "pleuth/carousels/real-057-3.jpg",
+   "pleuth/carousels/real-057-4.jpg",
+   "pleuth/carousels/real-057-5.jpg"
+  ],
+  "post": "Eight temperatures. One moved wire.\n\nEight readings drift together, so they look for a process upset.\n\nUnplug one channel and the other seven recover. Its wire is touching a higher voltage and pulling the shared common up with it.\n\nFix the wire. Then use isolated channels.\n\nEight faults or one? How do you tell?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-101",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Good parts. Bad afternoon.",
+  "sub": "Packaging. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-101-1.jpg",
+  "thumb": "pleuth/carousels/real-101-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-101-1.jpg",
+   "pleuth/carousels/real-101-2.jpg",
+   "pleuth/carousels/real-101-3.jpg",
+   "pleuth/carousels/real-101-4.jpg",
+   "pleuth/carousels/real-101-5.jpg"
+  ],
+  "post": "Good parts. Bad afternoon.\n\nRejects storm in at three each day, so they quarantine the parts.\n\nThe picture gets brighter as the sun crosses a skylight. The parts were good the whole time.\n\nShroud the camera and strobe the light. Then prove it with reference parts.\n\nWhat does your line do at the same time every day?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-real-064",
+  "group": "Pleuth · Photoreal carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Accurate at breakfast. Wrong by lunch.",
+  "sub": "Industrial bakery. Swipe through the first guess, the evidence and the fix.",
+  "meta": "Illustrative scene. AI-generated, synthetic data. Draft for engineering review.",
+  "src": "pleuth/carousels/real-064-1.jpg",
+  "thumb": "pleuth/carousels/real-064-1.jpg",
+  "slides": [
+   "pleuth/carousels/real-064-1.jpg",
+   "pleuth/carousels/real-064-2.jpg",
+   "pleuth/carousels/real-064-3.jpg",
+   "pleuth/carousels/real-064-4.jpg",
+   "pleuth/carousels/real-064-5.jpg"
+  ],
+  "post": "Accurate at breakfast. Wrong by lunch.\n\nThe batch weights drift through the day, and the load cell gets the blame.\n\nThe error follows the pipe temperature. New pipework warms up, stiffens, and lifts the hopper.\n\nFit a flexible joint. Then repeat the test weights when it is hot.\n\nWhat changed on your scale besides the scale?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "video",
   "id": "real-028",
   "group": "Pleuth · Six more industries",
   "ratio": "1920×1080 · 21 s",
