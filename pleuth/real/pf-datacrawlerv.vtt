@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.298
+Ask three systems what happened.
+
+00:00:02.298 --> 00:00:03.706
+You get three stories.
+
+00:00:04.106 --> 00:00:07.079
+The controller. The alarm log. The MES.
+
+00:00:07.079 --> 00:00:09.290
+Each one keeps its own clock.
+
+00:00:09.840 --> 00:00:13.290
+Data Crawler reads them all, and puts them on one clock.
+
+00:00:13.290 --> 00:00:15.323
+Now you can see what moved first.
+
+00:00:15.873 --> 00:00:18.753
+It reads. It never writes to your controls.
+

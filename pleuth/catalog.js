@@ -1,6 +1,411 @@
 const PLEUTH = [
  {
   "type": "video",
+  "id": "pf-modulo",
+  "group": "Pleuth · Five products",
+  "ratio": "1920×1080 · 20 s",
+  "title": "Everyone hears it. Nobody agrees what it is.",
+  "sub": "Modulo. One spot, two readings, before and after the repair.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/real/pf-modulo.mp4",
+  "thumb": "pleuth/real/pf-modulo.jpg",
+  "captions": "pleuth/real/pf-modulo.vtt"
+ },
+ {
+  "type": "video",
+  "id": "pf-datacrawler",
+  "group": "Pleuth · Five products",
+  "ratio": "1920×1080 · 22 s",
+  "title": "Three systems. Three stories.",
+  "sub": "Data Crawler. The controller, the alarm log and the MES on one clock. Read only.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/real/pf-datacrawler.mp4",
+  "thumb": "pleuth/real/pf-datacrawler.jpg",
+  "captions": "pleuth/real/pf-datacrawler.vtt"
+ },
+ {
+  "type": "video",
+  "id": "pf-troubleshoot",
+  "group": "Pleuth · Five products",
+  "ratio": "1920×1080 · 21 s",
+  "title": "Four first guesses. All wrong.",
+  "sub": "Troubleshoot Agent. Likely causes in order, with the evidence for each one.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/real/pf-troubleshoot.mp4",
+  "thumb": "pleuth/real/pf-troubleshoot.jpg",
+  "captions": "pleuth/real/pf-troubleshoot.vtt"
+ },
+ {
+  "type": "video",
+  "id": "pf-maintenance",
+  "group": "Pleuth · Five products",
+  "ratio": "1920×1080 · 23 s",
+  "title": "Fixed it. Great. Who wrote it down?",
+  "sub": "Maintenance Agent. A draft work order: what failed, what changed, how to prove it.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/real/pf-maintenance.mp4",
+  "thumb": "pleuth/real/pf-maintenance.jpg",
+  "captions": "pleuth/real/pf-maintenance.vtt"
+ },
+ {
+  "type": "video",
+  "id": "pf-crawler",
+  "group": "Pleuth · Five products",
+  "ratio": "1920×1080 · 20 s",
+  "title": "The part is on the other side of the building.",
+  "sub": "Plant Crawler. A concept robot that makes the trip. AI-rendered from CAD.",
+  "meta": "Concept robot, AI-rendered from CAD. Draft for review.",
+  "src": "pleuth/real/pf-crawler.mp4",
+  "thumb": "pleuth/real/pf-crawler.jpg",
+  "captions": "pleuth/real/pf-crawler.vtt"
+ },
+ {
+  "type": "video",
+  "id": "pf-modulov",
+  "group": "Pleuth · Five products vertical",
+  "ratio": "720×1280 · 20 s",
+  "title": "Everyone hears it. Nobody agrees what it is.",
+  "sub": "Modulo. One spot, two readings, before and after the repair.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/real/pf-modulov.mp4",
+  "thumb": "pleuth/real/pf-modulov.jpg",
+  "captions": "pleuth/real/pf-modulov.vtt"
+ },
+ {
+  "type": "video",
+  "id": "pf-datacrawlerv",
+  "group": "Pleuth · Five products vertical",
+  "ratio": "720×1280 · 22 s",
+  "title": "Three systems. Three stories.",
+  "sub": "Data Crawler. The controller, the alarm log and the MES on one clock. Read only.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/real/pf-datacrawlerv.mp4",
+  "thumb": "pleuth/real/pf-datacrawlerv.jpg",
+  "captions": "pleuth/real/pf-datacrawlerv.vtt"
+ },
+ {
+  "type": "video",
+  "id": "pf-troubleshootv",
+  "group": "Pleuth · Five products vertical",
+  "ratio": "720×1280 · 21 s",
+  "title": "Four first guesses. All wrong.",
+  "sub": "Troubleshoot Agent. Likely causes in order, with the evidence for each one.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/real/pf-troubleshootv.mp4",
+  "thumb": "pleuth/real/pf-troubleshootv.jpg",
+  "captions": "pleuth/real/pf-troubleshootv.vtt"
+ },
+ {
+  "type": "video",
+  "id": "pf-maintenancev",
+  "group": "Pleuth · Five products vertical",
+  "ratio": "720×1280 · 23 s",
+  "title": "Fixed it. Great. Who wrote it down?",
+  "sub": "Maintenance Agent. A draft work order: what failed, what changed, how to prove it.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/real/pf-maintenancev.mp4",
+  "thumb": "pleuth/real/pf-maintenancev.jpg",
+  "captions": "pleuth/real/pf-maintenancev.vtt"
+ },
+ {
+  "type": "video",
+  "id": "pf-crawlerv",
+  "group": "Pleuth · Five products vertical",
+  "ratio": "720×1280 · 20 s",
+  "title": "The part is on the other side of the building.",
+  "sub": "Plant Crawler. A concept robot that makes the trip. AI-rendered from CAD.",
+  "meta": "Concept robot, AI-rendered from CAD. Draft for review.",
+  "src": "pleuth/real/pf-crawlerv.mp4",
+  "thumb": "pleuth/real/pf-crawlerv.jpg",
+  "captions": "pleuth/real/pf-crawlerv.vtt"
+ },
+ {
+  "type": "image",
+  "id": "c-pf-modulo-1-two-readings",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Everyone hears it. Nobody agrees what it is.",
+  "sub": "Modulo. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-modulo-1-two-readings-1.jpg",
+  "thumb": "pleuth/carousels/pf-modulo-1-two-readings-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-modulo-1-two-readings-1.jpg",
+   "pleuth/carousels/pf-modulo-1-two-readings-2.jpg",
+   "pleuth/carousels/pf-modulo-1-two-readings-3.jpg",
+   "pleuth/carousels/pf-modulo-1-two-readings-4.jpg",
+   "pleuth/carousels/pf-modulo-1-two-readings-5.jpg"
+  ],
+  "post": "Everyone hears it. Nobody agrees what it is.\n\nOne person says it always sounded like that. Another wants to order a motor.\n\nLock it out and mark one spot on the housing. Put Modulo on the mark, clear the machine, start it, and take a reading. Make the repair. Then read the same spot again, at the same speed and load.\n\nIf the number did not move, neither did the problem.\n\nWhich machine in your plant starts that argument?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-modulo-2-the-loud-one",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "The loud one is not always the bad one.",
+  "sub": "Modulo. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-modulo-2-the-loud-one-1.jpg",
+  "thumb": "pleuth/carousels/pf-modulo-2-the-loud-one-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-modulo-2-the-loud-one-1.jpg",
+   "pleuth/carousels/pf-modulo-2-the-loud-one-2.jpg",
+   "pleuth/carousels/pf-modulo-2-the-loud-one-3.jpg",
+   "pleuth/carousels/pf-modulo-2-the-loud-one-4.jpg",
+   "pleuth/carousels/pf-modulo-2-the-loud-one-5.jpg"
+  ],
+  "post": "The loud one is not always the bad one.\n\nMost plants have two machines doing the same job. That is free evidence, and hardly anyone uses it.\n\nMeasure both. Same job, same speed, same spot on each housing. If they read alike, the noise is probably normal. If one stands apart, start there.\n\nA reading tells you where to look. It does not name the part.\n\nDo you have a twin you could compare this week?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-modulo-3-will-not",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Three things Modulo will not do.",
+  "sub": "Modulo. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-modulo-3-will-not-1.jpg",
+  "thumb": "pleuth/carousels/pf-modulo-3-will-not-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-modulo-3-will-not-1.jpg",
+   "pleuth/carousels/pf-modulo-3-will-not-2.jpg",
+   "pleuth/carousels/pf-modulo-3-will-not-3.jpg",
+   "pleuth/carousels/pf-modulo-3-will-not-4.jpg",
+   "pleuth/carousels/pf-modulo-3-will-not-5.jpg"
+  ],
+  "post": "Three things Modulo will not do.\n\n1. Replace lockout. You still isolate the machine before you touch it.\n2. Name the broken part. It shows that something changed, and where.\n3. Stop your machine. It measures. Your team decides.\n\nWhat it will do is settle an argument with a number.\n\nWhat do you wish a sensor vendor had told you up front?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-datacrawler-1-three-stories",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Three systems. Three stories.",
+  "sub": "Data Crawler. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-datacrawler-1-three-stories-1.jpg",
+  "thumb": "pleuth/carousels/pf-datacrawler-1-three-stories-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-datacrawler-1-three-stories-1.jpg",
+   "pleuth/carousels/pf-datacrawler-1-three-stories-2.jpg",
+   "pleuth/carousels/pf-datacrawler-1-three-stories-3.jpg",
+   "pleuth/carousels/pf-datacrawler-1-three-stories-4.jpg",
+   "pleuth/carousels/pf-datacrawler-1-three-stories-5.jpg"
+  ],
+  "post": "Three systems. Three stories.\n\nThe controller says the power dipped at 02:14. The alarm log says the drive reset at 02:09. So the drive went first?\n\nNo. The alarm log's clock was more than four minutes out.\n\nData Crawler reads the records and puts them on one clock. Then you can see what moved first.\n\nWhen did someone last check that your clocks agree?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-datacrawler-2-what-moved-first",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "The line is slow. What moved first?",
+  "sub": "Data Crawler. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-datacrawler-2-what-moved-first-1.jpg",
+  "thumb": "pleuth/carousels/pf-datacrawler-2-what-moved-first-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-datacrawler-2-what-moved-first-1.jpg",
+   "pleuth/carousels/pf-datacrawler-2-what-moved-first-2.jpg",
+   "pleuth/carousels/pf-datacrawler-2-what-moved-first-3.jpg",
+   "pleuth/carousels/pf-datacrawler-2-what-moved-first-4.jpg",
+   "pleuth/carousels/pf-datacrawler-2-what-moved-first-5.jpg"
+  ],
+  "post": "The line is slow. What moved first?\n\nA. The operator changed the speed.\nB. The drive went back to an old speed.\nC. The power dipped.\n\nIt was C. The drive restarted and loaded its stored speed. The controller never noticed, because nothing changed on its side.\n\nYou only see that when the records share one clock.\n\nWhich answer would your plant have picked?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-datacrawler-3-will-not",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Three things Data Crawler will not do.",
+  "sub": "Data Crawler. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-datacrawler-3-will-not-1.jpg",
+  "thumb": "pleuth/carousels/pf-datacrawler-3-will-not-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-datacrawler-3-will-not-1.jpg",
+   "pleuth/carousels/pf-datacrawler-3-will-not-2.jpg",
+   "pleuth/carousels/pf-datacrawler-3-will-not-3.jpg",
+   "pleuth/carousels/pf-datacrawler-3-will-not-4.jpg",
+   "pleuth/carousels/pf-datacrawler-3-will-not-5.jpg"
+  ],
+  "post": "Three things Data Crawler will not do.\n\n1. Write to your PLC. No setpoints, no logic, no resets.\n2. Clear an alarm. Your operators stay in charge of the line.\n3. Change a recipe. Reading is the whole job.\n\nControls people ask this first, and they are right to.\n\nWhat is the first question your controls engineer asks a vendor?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-troubleshoot-1-wrong-guesses",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Three first guesses. All wrong.",
+  "sub": "Troubleshoot Agent. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-troubleshoot-1-wrong-guesses-1.jpg",
+  "thumb": "pleuth/carousels/pf-troubleshoot-1-wrong-guesses-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-troubleshoot-1-wrong-guesses-1.jpg",
+   "pleuth/carousels/pf-troubleshoot-1-wrong-guesses-2.jpg",
+   "pleuth/carousels/pf-troubleshoot-1-wrong-guesses-3.jpg",
+   "pleuth/carousels/pf-troubleshoot-1-wrong-guesses-4.jpg",
+   "pleuth/carousels/pf-troubleshoot-1-wrong-guesses-5.jpg"
+  ],
+  "post": "Three first guesses. All wrong.\n\nSteel forging: they blamed the pump. It was the oil cooler.\nPharma packing: they blamed the camera. It was the splice tape.\nBottling: they blamed the operator. It was a speed stored in the drive.\n\nThe first guess is usually the part you can see. The cause is often one step upstream.\n\nWhat was the best wrong guess you ever heard?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-troubleshoot-2-rank-test-drop",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Rank it. Test it. Drop it.",
+  "sub": "Troubleshoot Agent. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-troubleshoot-2-rank-test-drop-1.jpg",
+  "thumb": "pleuth/carousels/pf-troubleshoot-2-rank-test-drop-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-troubleshoot-2-rank-test-drop-1.jpg",
+   "pleuth/carousels/pf-troubleshoot-2-rank-test-drop-2.jpg",
+   "pleuth/carousels/pf-troubleshoot-2-rank-test-drop-3.jpg",
+   "pleuth/carousels/pf-troubleshoot-2-rank-test-drop-4.jpg",
+   "pleuth/carousels/pf-troubleshoot-2-rank-test-drop-5.jpg"
+  ],
+  "post": "Rank it. Test it. Drop it.\n\nRank it: list the likely causes, with the evidence next to each one.\nTest it: pick the one check that separates the top two.\nDrop it: if the check says no, that cause moves down the list.\n\nTroubleshoot Agent keeps the list. You run the check and make the call.\n\nHow does your crew decide what to test first?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-troubleshoot-3-will-not",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Three things Troubleshoot Agent will not do.",
+  "sub": "Troubleshoot Agent. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-troubleshoot-3-will-not-1.jpg",
+  "thumb": "pleuth/carousels/pf-troubleshoot-3-will-not-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-troubleshoot-3-will-not-1.jpg",
+   "pleuth/carousels/pf-troubleshoot-3-will-not-2.jpg",
+   "pleuth/carousels/pf-troubleshoot-3-will-not-3.jpg",
+   "pleuth/carousels/pf-troubleshoot-3-will-not-4.jpg",
+   "pleuth/carousels/pf-troubleshoot-3-will-not-5.jpg"
+  ],
+  "post": "Three things Troubleshoot Agent will not do.\n\n1. Hide its reasons. Every cause comes with the evidence behind it.\n2. Make the call. It ranks. You decide what to test.\n3. Touch your controls. Any change is made by your people, under your rules.\n\nWould you trust a ranked list if you could see why each item is there?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-maintenance-1-who-wrote-it-down",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Fixed it. Great. Who wrote it down?",
+  "sub": "Maintenance Agent. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-maintenance-1-who-wrote-it-down-1.jpg",
+  "thumb": "pleuth/carousels/pf-maintenance-1-who-wrote-it-down-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-maintenance-1-who-wrote-it-down-1.jpg",
+   "pleuth/carousels/pf-maintenance-1-who-wrote-it-down-2.jpg",
+   "pleuth/carousels/pf-maintenance-1-who-wrote-it-down-3.jpg",
+   "pleuth/carousels/pf-maintenance-1-who-wrote-it-down-4.jpg",
+   "pleuth/carousels/pf-maintenance-1-who-wrote-it-down-5.jpg"
+  ],
+  "post": "Fixed it. Great. Who wrote it down?\n\nThree months later it trips again. The person who fixed it is on another shift, and everyone starts from zero.\n\nMaintenance Agent drafts the work order: what failed, what changed, and how to prove it. A person reads it, corrects it, and approves it.\n\nThe next shift starts with the answer.\n\nHow much of your plant's history lives in one person's head?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-maintenance-2-not-a-work-order",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "“Fixed cooler.” That is not a work order.",
+  "sub": "Maintenance Agent. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-maintenance-2-not-a-work-order-1.jpg",
+  "thumb": "pleuth/carousels/pf-maintenance-2-not-a-work-order-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-maintenance-2-not-a-work-order-1.jpg",
+   "pleuth/carousels/pf-maintenance-2-not-a-work-order-2.jpg",
+   "pleuth/carousels/pf-maintenance-2-not-a-work-order-3.jpg",
+   "pleuth/carousels/pf-maintenance-2-not-a-work-order-4.jpg",
+   "pleuth/carousels/pf-maintenance-2-not-a-work-order-5.jpg"
+  ],
+  "post": "“Fixed cooler.” That is not a work order.\n\nThree lines would have saved the next person a shift of guessing:\n\nWhat did the machine do? Cycle time climbed with the oil temperature, all day.\nWhat did you find and change? Cooler fins packed with dirt. Cleaned both sides.\nHow will you prove it? A flat line through the hottest hours.\n\nMaintenance Agent drafts those three. You correct them.\n\nWhat is the shortest work order you have ever inherited?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-maintenance-3-will-not",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Three things Maintenance Agent will not do.",
+  "sub": "Maintenance Agent. Five slides with post text.",
+  "meta": "Illustrative scenes, AI-generated, synthetic data. Draft for review.",
+  "src": "pleuth/carousels/pf-maintenance-3-will-not-1.jpg",
+  "thumb": "pleuth/carousels/pf-maintenance-3-will-not-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-maintenance-3-will-not-1.jpg",
+   "pleuth/carousels/pf-maintenance-3-will-not-2.jpg",
+   "pleuth/carousels/pf-maintenance-3-will-not-3.jpg",
+   "pleuth/carousels/pf-maintenance-3-will-not-4.jpg",
+   "pleuth/carousels/pf-maintenance-3-will-not-5.jpg"
+  ],
+  "post": "Three things Maintenance Agent will not do.\n\n1. Sign for you. Every draft waits for a person.\n2. Skip the retest. The draft ends with how to prove the repair.\n3. Turn a wrench. Your crew does the work. It does the typing.\n\nWho does the typing in your shop today?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nIllustrative scene. AI-generated images, synthetic data."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-crawler-1-the-other-side",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "The part is on the other side of the building.",
+  "sub": "Plant Crawler. Five slides with post text.",
+  "meta": "Concept robot, AI-rendered from CAD. Engineering estimates. Draft for review.",
+  "src": "pleuth/carousels/pf-crawler-1-the-other-side-1.jpg",
+  "thumb": "pleuth/carousels/pf-crawler-1-the-other-side-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-crawler-1-the-other-side-1.jpg",
+   "pleuth/carousels/pf-crawler-1-the-other-side-2.jpg",
+   "pleuth/carousels/pf-crawler-1-the-other-side-3.jpg",
+   "pleuth/carousels/pf-crawler-1-the-other-side-4.jpg",
+   "pleuth/carousels/pf-crawler-1-the-other-side-5.jpg"
+  ],
+  "post": "The part is on the other side of the building. And now, so is your best technician.\n\nPlant Crawler is our concept for that walk. Two arms pick from the table, a belt in the middle carries the load, and it hands over to a person at the line.\n\nYour technician stays with the machine.\n\nHow far is your parts crib from your worst machine?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nConcept robot, AI-rendered from CAD. Weights are engineering estimates."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-crawler-2-what-can-it-lift",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "What can one robot arm lift?",
+  "sub": "Plant Crawler. Five slides with post text.",
+  "meta": "Concept robot, AI-rendered from CAD. Engineering estimates. Draft for review.",
+  "src": "pleuth/carousels/pf-crawler-2-what-can-it-lift-1.jpg",
+  "thumb": "pleuth/carousels/pf-crawler-2-what-can-it-lift-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-crawler-2-what-can-it-lift-1.jpg",
+   "pleuth/carousels/pf-crawler-2-what-can-it-lift-2.jpg",
+   "pleuth/carousels/pf-crawler-2-what-can-it-lift-3.jpg",
+   "pleuth/carousels/pf-crawler-2-what-can-it-lift-4.jpg",
+   "pleuth/carousels/pf-crawler-2-what-can-it-lift-5.jpg"
+  ],
+  "post": "What can one robot arm lift?\n\nYes: a small motor cover, a glass bottle, a milk carton.\nNo: a motor stator this size. It is about 4.2 kg, and one arm is limited to about 3.1 kg.\n\nSo heavy parts ride the belt. A person loads them, and the belt does the carrying.\n\nThese are our engineering estimates for a concept robot. We would rather show you the limit than a trick shot.\n\nWhat is the heaviest part your crew carries by hand?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nConcept robot, AI-rendered from CAD. Weights are engineering estimates."
+ },
+ {
+  "type": "image",
+  "id": "c-pf-crawler-3-will-not",
+  "group": "Pleuth · Product carousels",
+  "ratio": "1080×1350 · 5 slides",
+  "title": "Three things Plant Crawler will not do.",
+  "sub": "Plant Crawler. Five slides with post text.",
+  "meta": "Concept robot, AI-rendered from CAD. Engineering estimates. Draft for review.",
+  "src": "pleuth/carousels/pf-crawler-3-will-not-1.jpg",
+  "thumb": "pleuth/carousels/pf-crawler-3-will-not-1.jpg",
+  "slides": [
+   "pleuth/carousels/pf-crawler-3-will-not-1.jpg",
+   "pleuth/carousels/pf-crawler-3-will-not-2.jpg",
+   "pleuth/carousels/pf-crawler-3-will-not-3.jpg",
+   "pleuth/carousels/pf-crawler-3-will-not-4.jpg",
+   "pleuth/carousels/pf-crawler-3-will-not-5.jpg"
+  ],
+  "post": "Three things Plant Crawler will not do.\n\n1. Pretend to be finished. It is a concept robot, rendered from its real CAD. It is not in a customer plant yet.\n2. Reset a safety stop. A person walks over, looks, and resets it.\n3. Replace your technician. It does the walking. They do the thinking.\n\nIf it could fetch one thing for you every day, what would it be?\n\nBring us one fault. We find the root cause with your crew. Book a call at pleuth.com\n\nConcept robot, AI-rendered from CAD. Weights are engineering estimates."
+ },
+ {
+  "type": "video",
   "id": "real-017",
   "group": "Pleuth · Mining and boiler room",
   "ratio": "1920×1080 · 21 s",
