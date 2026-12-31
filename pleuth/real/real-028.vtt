@@ -1,0 +1,23 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:02.618
+One bad pack. Every roll change.
+
+00:00:03.468 --> 00:00:05.621
+One reject after each roll change,
+
+00:00:05.621 --> 00:00:07.521
+and the camera gets the blame.
+
+00:00:08.071 --> 00:00:09.748
+The error follows the splice.
+
+00:00:09.748 --> 00:00:12.871
+The sensor is reading the splice tape as a print mark.
+
+00:00:13.871 --> 00:00:16.504
+Add a window that ignores double marks.
+
+00:00:16.504 --> 00:00:17.989
+Then test ten splices.
+
