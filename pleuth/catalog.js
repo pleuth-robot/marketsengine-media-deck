@@ -97,6 +97,30 @@ const PLEUTH = [
  },
  {
   "type": "video",
+  "id": "ad-pasta",
+  "group": "Pleuth · Live-action ads",
+  "ratio": "1280×720 · 42 s",
+  "title": "Spaghetti that snaps overnight",
+  "sub": "Pasta factory. Found: Flour crust on the humidity probe. Fixed: New probe. Weekly clean added.",
+  "meta": "All five products. Every scene is AI-generated video. Concept robot, synthetic data. Results are example numbers, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/ad-pasta.mp4",
+  "thumb": "pleuth/fixes/ad-pasta.jpg",
+  "captions": "pleuth/fixes/ad-pasta.vtt"
+ },
+ {
+  "type": "video",
+  "id": "ad-rec",
+  "group": "Pleuth · Live-action ads",
+  "ratio": "1280×720 · 42 s",
+  "title": "Blue bottles in the clear bale",
+  "sub": "Plastic recycling. Found: Valve 7 glued up with syrup. Fixed: One new valve. Air filter changed.",
+  "meta": "All five products. Every scene is AI-generated video. Concept robot, synthetic data. Results are example numbers, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/ad-rec.mp4",
+  "thumb": "pleuth/fixes/ad-rec.jpg",
+  "captions": "pleuth/fixes/ad-rec.vtt"
+ },
+ {
+  "type": "video",
   "id": "ftf-dairy",
   "group": "Pleuth · Fault to fix, 20 plants",
   "ratio": "1280×720 · 63 s",
