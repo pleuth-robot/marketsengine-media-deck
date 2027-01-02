@@ -1,0 +1,176 @@
+WEBVTT
+
+00:00:00.900 --> 00:00:01.754
+Nine machines.
+
+00:00:01.754 --> 00:00:03.095
+Nine different alarms.
+
+00:00:03.095 --> 00:00:04.559
+All on the same morning.
+
+00:00:05.859 --> 00:00:07.512
+A gripper that won't close.
+
+00:00:07.512 --> 00:00:08.921
+A door that won't open.
+
+00:00:08.921 --> 00:00:10.453
+A mould that won't eject.
+
+00:00:10.453 --> 00:00:12.903
+Nine small problems, every five minutes.
+
+00:00:13.803 --> 00:00:15.917
+So nine people fixed nine things.
+
+00:00:15.917 --> 00:00:16.814
+New cylinders.
+
+00:00:16.814 --> 00:00:17.582
+New sensors.
+
+00:00:17.582 --> 00:00:18.223
+New hoses.
+
+00:00:18.223 --> 00:00:20.080
+By lunch, everything was new.
+
+00:00:20.080 --> 00:00:21.938
+And everything still stopped.
+
+00:00:22.938 --> 00:00:24.702
+We didn't add a tenth repair.
+
+00:00:24.702 --> 00:00:27.135
+We put one Modulo on the air compressor.
+
+00:00:27.135 --> 00:00:29.568
+The one machine nobody complained about.
+
+00:00:30.868 --> 00:00:32.132
+And it tells a story.
+
+00:00:32.132 --> 00:00:35.685
+Every five minutes, the compressor suddenly works like mad.
+
+00:00:35.685 --> 00:00:36.528
+Then it rests.
+
+00:00:36.528 --> 00:00:37.190
+Then again.
+
+00:00:37.190 --> 00:00:39.780
+Like someone, somewhere, leaves a tap open.
+
+00:00:41.230 --> 00:00:45.711
+Data Crawler reads all nine alarm lists, the air pressure, and the dryer.
+
+00:00:45.711 --> 00:00:47.983
+Then it puts everything on one clock.
+
+00:00:47.983 --> 00:00:51.175
+And the nine problems line up, one behind the other.
+
+00:00:51.175 --> 00:00:52.588
+Farthest machine first.
+
+00:00:54.238 --> 00:00:56.752
+Troubleshoot Agent ranks three suspects.
+
+00:00:56.752 --> 00:00:58.638
+They all breathe the same air.
+
+00:00:58.638 --> 00:01:00.712
+So here is one test for all nine.
+
+00:01:00.712 --> 00:01:03.667
+Send the air around the dryer, for ten minutes.
+
+00:01:03.667 --> 00:01:06.558
+If the alarms stop, the dryer is lying to you.
+
+00:01:08.209 --> 00:01:09.664
+Air through the dryer.
+
+00:01:09.664 --> 00:01:10.458
+Nine alarms.
+
+00:01:10.458 --> 00:01:11.848
+Air around the dryer.
+
+00:01:11.848 --> 00:01:12.178
+None.
+
+00:01:12.178 --> 00:01:12.708
+Not one.
+
+00:01:12.708 --> 00:01:14.494
+Nine faults were one fault.
+
+00:01:15.894 --> 00:01:16.876
+And there it is.
+
+00:01:16.876 --> 00:01:20.622
+A small brass valve that should open for a second, and close.
+
+00:01:20.622 --> 00:01:21.235
+It opened.
+
+00:01:21.235 --> 00:01:22.218
+It never closed.
+
+00:01:22.218 --> 00:01:24.305
+All the air went out on the floor.
+
+00:01:25.955 --> 00:01:29.094
+Maintenance Agent turns nine work orders into one.
+
+00:01:29.094 --> 00:01:31.668
+What failed, what to do, how to prove it.
+
+00:01:31.668 --> 00:01:33.990
+And it waits for a person to say yes.
+
+00:01:35.790 --> 00:01:38.977
+Plant Crawler takes the right valve off the bench.
+
+00:01:38.977 --> 00:01:39.614
+One valve.
+
+00:01:39.614 --> 00:01:41.080
+Not nine bags of parts.
+
+00:01:42.380 --> 00:01:44.220
+It rolls past all nine machines.
+
+00:01:44.220 --> 00:01:47.672
+They have no idea how much trouble this little thing caused.
+
+00:01:49.472 --> 00:01:49.994
+Air off.
+
+00:01:49.994 --> 00:01:50.451
+Locked.
+
+00:01:50.451 --> 00:01:51.301
+New valve in.
+
+00:01:52.401 --> 00:01:53.402
+Same test again.
+
+00:01:53.402 --> 00:01:56.843
+This time the air goes through the dryer, as it should.
+
+00:01:56.843 --> 00:01:57.969
+And nothing trips.
+
+00:01:57.969 --> 00:01:59.659
+Nine machines, zero alarms.
+
+00:02:01.559 --> 00:02:01.953
+Pleuth.
+
+00:02:01.953 --> 00:02:03.923
+Bring us the fault nobody can find.
+

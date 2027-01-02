@@ -1,0 +1,185 @@
+WEBVTT
+
+00:00:00.900 --> 00:00:05.257
+Something in this mill is drawing lines on perfect aluminium.
+
+00:00:06.557 --> 00:00:08.906
+Faint bars, straight across the sheet.
+
+00:00:08.906 --> 00:00:11.442
+You can only see them in the right light.
+
+00:00:11.442 --> 00:00:14.409
+Unfortunately, the customer has the right light.
+
+00:00:15.309 --> 00:00:16.999
+So they changed the rolls.
+
+00:00:16.999 --> 00:00:17.714
+Four times.
+
+00:00:17.714 --> 00:00:19.339
+They changed the coolant.
+
+00:00:19.339 --> 00:00:21.549
+They had a word with the supplier.
+
+00:00:21.549 --> 00:00:22.394
+Eleven weeks.
+
+00:00:22.394 --> 00:00:24.019
+The lines are still here.
+
+00:00:25.019 --> 00:00:26.096
+We start small.
+
+00:00:26.096 --> 00:00:28.250
+One Modulo, on the mill motor.
+
+00:00:28.250 --> 00:00:29.326
+It has one job.
+
+00:00:29.326 --> 00:00:31.624
+It feels how the machine shakes.
+
+00:00:32.924 --> 00:00:35.573
+And it feels the same shake all day.
+
+00:00:35.573 --> 00:00:38.810
+One hundred and twenty-eight times a second.
+
+00:00:38.810 --> 00:00:39.767
+Fast or slow.
+
+00:00:39.767 --> 00:00:41.312
+New rolls, old rolls.
+
+00:00:41.312 --> 00:00:42.563
+It never changes.
+
+00:00:42.563 --> 00:00:43.593
+Remember that.
+
+00:00:45.043 --> 00:00:48.538
+Data Crawler reads what the plant already knows.
+
+00:00:48.538 --> 00:00:49.776
+The strip camera.
+
+00:00:49.776 --> 00:00:50.869
+The mill speed.
+
+00:00:50.869 --> 00:00:52.107
+The roll changes.
+
+00:00:52.107 --> 00:00:52.908
+And Modulo.
+
+00:00:52.908 --> 00:00:55.748
+Then it lines them all up on one clock.
+
+00:00:55.748 --> 00:00:56.767
+It only reads.
+
+00:00:56.767 --> 00:00:58.733
+It never touches a control.
+
+00:01:00.383 --> 00:01:05.421
+Now Troubleshoot Agent has three suspects, and one test that separates them.
+
+00:01:05.421 --> 00:01:07.144
+Roll the same coil faster.
+
+00:01:07.144 --> 00:01:11.254
+If a roll is marking the sheet, the lines stay where they are.
+
+00:01:11.254 --> 00:01:14.833
+If the lines spread apart, the whole stand is shaking.
+
+00:01:16.483 --> 00:01:18.390
+Six hundred metres a minute.
+
+00:01:18.390 --> 00:01:20.977
+Lines every seventy-eight millimetres.
+
+00:01:20.977 --> 00:01:22.951
+Nine hundred metres a minute.
+
+00:01:22.951 --> 00:01:25.130
+Every one hundred and seventeen.
+
+00:01:25.130 --> 00:01:25.947
+They spread.
+
+00:01:25.947 --> 00:01:27.512
+It was never the rolls.
+
+00:01:28.912 --> 00:01:29.715
+It was this.
+
+00:01:29.715 --> 00:01:31.989
+One worn plate, deep in the frame.
+
+00:01:31.989 --> 00:01:33.995
+Less than a millimetre of gap.
+
+00:01:33.995 --> 00:01:37.272
+Enough to let a machine as big as a house rattle.
+
+00:01:38.922 --> 00:01:41.213
+Maintenance Agent writes the job.
+
+00:01:41.213 --> 00:01:42.046
+What failed.
+
+00:01:42.046 --> 00:01:42.810
+What to do.
+
+00:01:42.810 --> 00:01:44.199
+And how to prove it.
+
+00:01:44.199 --> 00:01:47.046
+Then it waits, because a person says yes.
+
+00:01:47.046 --> 00:01:47.810
+Every time.
+
+00:01:49.610 --> 00:01:51.545
+Plant Crawler knows which plate.
+
+00:01:51.545 --> 00:01:54.204
+It picks up the new one, and keeps it level.
+
+00:01:55.504 --> 00:02:00.261
+Then it drives the part to the mill, while the crew makes the stand safe.
+
+00:02:00.261 --> 00:02:01.108
+Nobody walks.
+
+00:02:01.108 --> 00:02:02.802
+Nobody searches the store.
+
+00:02:04.602 --> 00:02:05.380
+New plate.
+
+00:02:05.380 --> 00:02:06.235
+Four bolts.
+
+00:02:06.235 --> 00:02:07.324
+Forty minutes.
+
+00:02:08.424 --> 00:02:10.435
+And then the same test again.
+
+00:02:10.435 --> 00:02:12.447
+Nine hundred metres a minute.
+
+00:02:12.447 --> 00:02:14.319
+This time, no lines at all.
+
+00:02:16.219 --> 00:02:16.684
+Pleuth.
+
+00:02:16.684 --> 00:02:19.011
+Bring us the fault nobody can find.
+

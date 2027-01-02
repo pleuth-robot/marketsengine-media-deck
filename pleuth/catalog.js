@@ -1,6 +1,78 @@
 const PLEUTH = [
  {
   "type": "video",
+  "id": "deep-alu",
+  "group": "Pleuth · Deep faults",
+  "ratio": "1280×720 · 2:22",
+  "title": "The lines nobody could explain",
+  "sub": "Aluminium rolling mill. Found: Frame plate worn, 0.9 mm gap. The one test: Roll the same coil faster. Do the lines spread?",
+  "meta": "All five products, each with its own scene. AI-generated scenes, concept robot, synthetic data. Example story, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/deep-alu.mp4",
+  "thumb": "pleuth/fixes/deep-alu.jpg",
+  "captions": "pleuth/fixes/deep-alu.vtt"
+ },
+ {
+  "type": "video",
+  "id": "deep-buck",
+  "group": "Pleuth · Deep faults",
+  "ratio": "1280×720 · 2:07",
+  "title": "Nine alarms, one liar",
+  "sub": "Plastic bucket factory. Found: Dryer valve stuck open. The one test: Send the air around the dryer. Do the alarms stop?",
+  "meta": "All five products, each with its own scene. AI-generated scenes, concept robot, synthetic data. Example story, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/deep-buck.mp4",
+  "thumb": "pleuth/fixes/deep-buck.jpg",
+  "captions": "pleuth/fixes/deep-buck.vtt"
+ },
+ {
+  "type": "video",
+  "id": "deep-sack",
+  "group": "Pleuth · Deep faults",
+  "ratio": "1280×720 · 2:16",
+  "title": "The scale that told the truth",
+  "sub": "Sugar packing hall. Found: Hopper air filter blocked. The one test: Fill at half speed. Does the error shrink?",
+  "meta": "All five products, each with its own scene. AI-generated scenes, concept robot, synthetic data. Example story, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/deep-sack.mp4",
+  "thumb": "pleuth/fixes/deep-sack.jpg",
+  "captions": "pleuth/fixes/deep-sack.vtt"
+ },
+ {
+  "type": "video",
+  "id": "deep-chee",
+  "group": "Pleuth · Deep faults",
+  "ratio": "1280×720 · 2:04",
+  "title": "Ten past two",
+  "sub": "Cheese dairy. Found: Network plug 7 loose. The one test: Start the wash pump at noon. Does the plant freeze?",
+  "meta": "All five products, each with its own scene. AI-generated scenes, concept robot, synthetic data. Example story, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/deep-chee.mp4",
+  "thumb": "pleuth/fixes/deep-chee.jpg",
+  "captions": "pleuth/fixes/deep-chee.vtt"
+ },
+ {
+  "type": "video",
+  "id": "deep-tyre",
+  "group": "Pleuth · Deep faults",
+  "ratio": "1280×720 · 1:59",
+  "title": "It only breaks on Sundays",
+  "sub": "Tyre factory. Found: Capacitor switch 4 welded. The one test: On a quiet day, switch the bank off. Do motors cool?",
+  "meta": "All five products, each with its own scene. AI-generated scenes, concept robot, synthetic data. Example story, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/deep-tyre.mp4",
+  "thumb": "pleuth/fixes/deep-tyre.jpg",
+  "captions": "pleuth/fixes/deep-tyre.vtt"
+ },
+ {
+  "type": "video",
+  "id": "deep-whl",
+  "group": "Pleuth · Deep faults",
+  "ratio": "1280×720 · 2:15",
+  "title": "One in nine thousand",
+  "sub": "Alloy wheel factory. Found: Message too short: 8 ms. The one test: Count messages sent and heard for one shift.",
+  "meta": "All five products, each with its own scene. AI-generated scenes, concept robot, synthetic data. Example story, not a customer result. Draft for review.",
+  "src": "pleuth/fixes/deep-whl.mp4",
+  "thumb": "pleuth/fixes/deep-whl.jpg",
+  "captions": "pleuth/fixes/deep-whl.vtt"
+ },
+ {
+  "type": "video",
   "id": "ad-bag",
   "group": "Pleuth · Live-action ads",
   "ratio": "1280×720 · 45 s",

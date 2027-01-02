@@ -1,0 +1,170 @@
+WEBVTT
+
+00:00:00.900 --> 00:00:01.947
+The wheel is there.
+
+00:00:01.947 --> 00:00:03.987
+The machine is waiting for the wheel.
+
+00:00:03.987 --> 00:00:05.034
+The wheel is there.
+
+00:00:06.334 --> 00:00:08.815
+It happens once in nine thousand wheels.
+
+00:00:08.815 --> 00:00:14.211
+Then everything stops, and someone walks over, lifts the wheel, and puts it down again.
+
+00:00:14.211 --> 00:00:15.017
+And it works.
+
+00:00:15.917 --> 00:00:17.687
+So, obviously, the sensor.
+
+00:00:17.687 --> 00:00:18.777
+They changed it.
+
+00:00:18.777 --> 00:00:19.798
+And changed it.
+
+00:00:19.798 --> 00:00:20.819
+And changed it.
+
+00:00:20.819 --> 00:00:24.156
+Four new sensors, and not one of them was broken.
+
+00:00:25.156 --> 00:00:27.931
+We start with a Modulo on the conveyor motor.
+
+00:00:27.931 --> 00:00:30.151
+Maybe the wheel arrives with a jolt.
+
+00:00:31.451 --> 00:00:31.993
+No jolt.
+
+00:00:31.993 --> 00:00:35.512
+The belt runs smooth, even in the second it happens.
+
+00:00:35.512 --> 00:00:35.851
+Good.
+
+00:00:35.851 --> 00:00:38.694
+Now we know it isn't something that moves.
+
+00:00:40.144 --> 00:00:42.111
+So Data Crawler looks closer.
+
+00:00:42.111 --> 00:00:42.925
+Much closer.
+
+00:00:42.925 --> 00:00:48.014
+Two controllers, one wire, and a clock that counts thousandths of a second.
+
+00:00:48.014 --> 00:00:52.017
+The first one says, wheel is ready, for eight milliseconds.
+
+00:00:52.017 --> 00:00:54.121
+The second one looks every six.
+
+00:00:54.121 --> 00:00:54.663
+Usually.
+
+00:00:56.313 --> 00:00:58.517
+Usually is the interesting word.
+
+00:00:58.517 --> 00:01:00.858
+Troubleshoot Agent wants one test.
+
+00:01:00.858 --> 00:01:01.478
+No tools.
+
+00:01:01.478 --> 00:01:02.235
+Just count.
+
+00:01:02.235 --> 00:01:04.921
+How many times did the first one speak?
+
+00:01:04.921 --> 00:01:07.813
+How many times did the second one hear it?
+
+00:01:09.463 --> 00:01:09.973
+Spoken.
+
+00:01:09.973 --> 00:01:12.232
+Nine thousand and twelve times.
+
+00:01:12.232 --> 00:01:12.669
+Heard.
+
+00:01:12.669 --> 00:01:14.491
+Nine thousand and eleven.
+
+00:01:14.491 --> 00:01:15.365
+There it is.
+
+00:01:15.365 --> 00:01:17.551
+One wheel that nobody noticed.
+
+00:01:18.951 --> 00:01:21.829
+Two good controllers, and a bad conversation.
+
+00:01:21.829 --> 00:01:26.050
+Once in a while, the second one is busy for fourteen milliseconds.
+
+00:01:26.050 --> 00:01:28.544
+It looks away, and the message is gone.
+
+00:01:30.194 --> 00:01:33.082
+So Maintenance Agent writes a software job.
+
+00:01:33.082 --> 00:01:36.574
+Hold the message, until the other side says, got it.
+
+00:01:36.574 --> 00:01:38.858
+It doesn't change the code itself.
+
+00:01:38.858 --> 00:01:41.880
+An engineer does that, and an engineer signs.
+
+00:01:43.680 --> 00:01:44.744
+And Plant Crawler?
+
+00:01:44.744 --> 00:01:46.341
+No part to bring this time.
+
+00:01:46.341 --> 00:01:49.593
+So it picks up the four sensors that did nothing wrong.
+
+00:01:50.893 --> 00:01:52.754
+And takes them back to the store.
+
+00:01:52.754 --> 00:01:53.656
+With an apology.
+
+00:01:55.456 --> 00:01:56.369
+One engineer.
+
+00:01:56.369 --> 00:01:57.563
+One small change.
+
+00:01:57.563 --> 00:01:59.388
+Tested on the bench first.
+
+00:02:00.488 --> 00:02:02.162
+And the same test again.
+
+00:02:02.162 --> 00:02:04.394
+Spoken, nine thousand and forty.
+
+00:02:04.394 --> 00:02:06.556
+Heard, nine thousand and forty.
+
+00:02:06.556 --> 00:02:07.741
+Every single one.
+
+00:02:09.641 --> 00:02:10.100
+Pleuth.
+
+00:02:10.100 --> 00:02:12.390
+Bring us the fault nobody can find.
+
